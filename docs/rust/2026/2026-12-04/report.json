@@ -2,265 +2,147 @@
   "metadata": {
     "date": "2026-12-04",
     "language": "rust",
-    "total_repositories": 15,
-    "total_stars": 506900,
-    "total_forks": 54330,
+    "total_repositories": 8,
+    "total_stars": 147104,
+    "total_forks": 11359,
     "generated_by": "GitHub Trending Scraper",
     "format_version": "1.0"
   },
   "repositories": [
     {
       "rank": 1,
-      "name": "janhq/jan",
-      "url": "https://github.com/janhq/jan",
-      "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+      "name": "Automattic/harper",
+      "url": "https://github.com/Automattic/harper",
+      "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
       "language": "Rust",
-      "stars": 46380,
-      "forks": 3316,
-      "stars_today": "25 stars today",
+      "stars": 18176,
+      "forks": 891,
+      "stars_today": "29 stars today",
       "built_by": [
-        "urmauur",
-        "qnixsynapse",
-        "hohieuai",
-        "thinhlpg",
-        "Vanalite"
+        "elijah-potter",
+        "hippietrail",
+        "dependabot",
+        "grantlemons",
+        "mcecode"
       ]
     },
     {
       "rank": 2,
-      "name": "oxc-project/tsrs",
-      "url": "https://github.com/oxc-project/tsrs",
-      "description": "Rust port of the TypeScript 7 type checker",
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 3579,
-      "forks": 90,
-      "stars_today": "30 stars today",
+      "stars": 9695,
+      "forks": 722,
+      "stars_today": "198 stars today",
       "built_by": [
-        "maschwenk",
-        "claude",
-        "Boshen",
+        "anerli",
+        "thrgreenwald",
         "github-actions",
-        "camc314"
+        "claude",
+        "ambikeesshh"
       ]
     },
     {
       "rank": 3,
-      "name": "malisper/pgrust",
-      "url": "https://github.com/malisper/pgrust",
-      "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+      "name": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars": 6390,
-      "forks": 263,
-      "stars_today": "25 stars today",
+      "stars": 55452,
+      "forks": 3867,
+      "stars_today": "188 stars today",
       "built_by": [
-        "malisper",
-        "claude",
+        "ctate",
+        "Railly",
+        "lahfir",
         "github-actions",
-        "detail-app"
-      ]
-    },
-    {
-      "rank": 4,
-      "name": "pola-rs/polars",
-      "url": "https://github.com/pola-rs/polars",
-      "description": "Extremely fast Query Engine for DataFrames, written in Rust",
-      "language": "Rust",
-      "stars": 40695,
-      "forks": 3286,
-      "stars_today": "37 stars today",
-      "built_by": [
-        "ritchie46",
-        "orlp",
-        "alexander-beedie",
-        "nameexhaustion",
-        "coastalwhite"
-      ]
-    },
-    {
-      "rank": 5,
-      "name": "t8y2/dbx",
-      "url": "https://github.com/t8y2/dbx",
-      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-      "language": "Rust",
-      "stars": 32337,
-      "forks": 2962,
-      "stars_today": "130 stars today",
-      "built_by": [
-        "t8y2",
-        "zipg",
-        "github-actions",
-        "eryajf",
-        "ThugKd"
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "juspay/hyperswitch",
-      "url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
-      "language": "Rust",
-      "stars": 45966,
-      "forks": 6706,
-      "stars_today": "12 stars today",
-      "built_by": [
-        "hyperswitch-bot",
-        "github-actions",
-        "SanchithHegde",
-        "AkshayaFoiger",
-        "swangi-kumari"
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "lbjlaq/Antigravity-Manager",
-      "url": "https://github.com/lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "language": "Rust",
-      "stars": 34855,
-      "forks": 3653,
-      "stars_today": "88 stars today",
-      "built_by": [
-        "lbjlaq",
-        "jeikl",
-        "JeikCode",
-        "cubelikeplayDaniel",
         "claude"
       ]
     },
     {
+      "rank": 4,
+      "name": "ankitects/anki",
+      "url": "https://github.com/ankitects/anki",
+      "description": "Anki is a smart spaced repetition flashcard program",
+      "language": "Rust",
+      "stars": 33240,
+      "forks": 3477,
+      "stars_today": "30 stars today",
+      "built_by": [
+        "dae",
+        "hgiesel",
+        "RumovZ",
+        "abdnh",
+        "Arthur-Milchior"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "stars": 5005,
+      "forks": 142,
+      "stars_today": "552 stars today",
+      "built_by": [
+        "dmtrKovalenko",
+        "claude",
+        "ryanleecode",
+        "ashtonchew",
+        "HEOJUNFO"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "rolldown/rolldown",
+      "url": "https://github.com/rolldown/rolldown",
+      "description": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.",
+      "language": "Rust",
+      "stars": 14160,
+      "forks": 1038,
+      "stars_today": "16 stars today",
+      "built_by": [
+        "hyfdev",
+        "shulaoda",
+        "IWANABETHATGUY",
+        "renovate",
+        "sapphi-red"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "rustls/rustls",
+      "url": "https://github.com/rustls/rustls",
+      "description": "A modern TLS library in Rust",
+      "language": "Rust",
+      "stars": 7896,
+      "forks": 968,
+      "stars_today": "22 stars today",
+      "built_by": [
+        "ctz",
+        "djc",
+        "cpu",
+        "briansmith",
+        "renovate-bot"
+      ]
+    },
+    {
       "rank": 8,
-      "name": "SaladDay/cc-switch-cli",
-      "url": "https://github.com/SaladDay/cc-switch-cli",
-      "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+      "name": "trymirai/uzu",
+      "url": "https://github.com/trymirai/uzu",
+      "description": "A high-performance inference engine for AI models",
       "language": "Rust",
-      "stars": 5660,
-      "forks": 535,
-      "stars_today": "11 stars today",
+      "stars": 3480,
+      "forks": 254,
+      "stars_today": "10 stars today",
       "built_by": [
-        "SaladDay",
-        "farion1231",
-        "claude",
-        "Owlbay",
-        "unive3sal"
-      ]
-    },
-    {
-      "rank": 9,
-      "name": "0xPlaygrounds/rig",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "language": "Rust",
-      "stars": 9376,
-      "forks": 1045,
-      "stars_today": "16 stars today",
-      "built_by": [
-        "gold-silver-copper",
-        "joshua-mo-143",
-        "cvauclair",
-        "mateobelanger",
-        "marieaurore123"
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "rtk-ai/rtk",
-      "url": "https://github.com/rtk-ai/rtk",
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "language": "Rust",
-      "stars": 88712,
-      "forks": 5723,
-      "stars_today": "140 stars today",
-      "built_by": [
-        "KuSh",
-        "claude",
-        "aeppling",
-        "pszymkowiak",
-        "FlorianBruniaux"
-      ]
-    },
-    {
-      "rank": 11,
-      "name": "rustdesk/rustdesk",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "language": "Rust",
-      "stars": 133039,
-      "forks": 21660,
-      "stars_today": "263 stars today",
-      "built_by": [
-        "rustdesk",
-        "fufesou",
-        "21pages",
-        "Kingtous",
-        "Heap-Hop"
-      ]
-    },
-    {
-      "rank": 12,
-      "name": "perspective-dev/perspective",
-      "url": "https://github.com/perspective-dev/perspective",
-      "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
-      "language": "Rust",
-      "stars": 12004,
-      "forks": 1395,
-      "stars_today": "37 stars today",
-      "built_by": [
-        "texodus",
-        "sc1f",
-        "timkpaine",
-        "Ro4052",
-        "redbearsam"
-      ]
-    },
-    {
-      "rank": 13,
-      "name": "louis-e/arnis",
-      "url": "https://github.com/louis-e/arnis",
-      "description": "Generate any location from the real world in Minecraft with a high level of detail.",
-      "language": "Rust",
-      "stars": 18993,
-      "forks": 1608,
-      "stars_today": "16 stars today",
-      "built_by": [
-        "louis-e",
-        "claude",
-        "dependabot",
-        "Oleg4260",
-        "Teddy563"
-      ]
-    },
-    {
-      "rank": 14,
-      "name": "wealthfolio/wealthfolio",
-      "url": "https://github.com/wealthfolio/wealthfolio",
-      "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
-      "language": "Rust",
-      "stars": 9878,
-      "forks": 868,
-      "stars_today": "13 stars today",
-      "built_by": [
-        "afadil",
-        "claude",
-        "Jonjon-prog",
-        "jay-tau",
-        "kryofin"
-      ]
-    },
-    {
-      "rank": 15,
-      "name": "ruffle-rs/ruffle",
-      "url": "https://github.com/ruffle-rs/ruffle",
-      "description": "A Flash Player emulator written in Rust",
-      "language": "Rust",
-      "stars": 19036,
-      "forks": 1220,
-      "stars_today": "17 stars today",
-      "built_by": [
-        "Dinnerbone",
-        "kjarosh",
-        "kmeisthax",
-        "Herschel",
-        "dependabot"
+        "uuuvn",
+        "eugenebokhan",
+        "CC-Yeh",
+        "agolokoz",
+        "alexxale"
       ]
     }
   ]

@@ -8,90 +8,135 @@
 ## Summary
 
 - **Date:** 2026-12-04
-- **Total Repositories:** 13
-- **Total Stars:** 252,746
-- **Total Forks:** 37,525
+- **Total Repositories:** 10
+- **Total Stars:** 345,897
+- **Total Forks:** 86,726
 - **Language:** C++
 
 ---
 
 ## Table of Contents
 
-1. [openvinotoolkit/openvino](#1-openvinotoolkitopenvino)
-2. [boykopovar/AnyPS5](#2-boykopovaranyps5)
-3. [microsoft/BitNet](#3-microsoftbitnet)
-4. [carla-simulator/carla](#4-carla-simulatorcarla)
-5. [intrinsic-ai/intrinsic-core](#5-intrinsic-aiintrinsic-core)
-6. [k2-fsa/sherpa-onnx](#6-k2-fsasherpa-onnx)
-7. [gabime/spdlog](#7-gabimespdlog)
-8. [incoai/splash](#8-incoaisplash)
-9. [hypery11/flipper-tesla-fsd](#9-hypery11flipper-tesla-fsd)
-10. [kvcache-ai/Mooncake](#10-kvcache-aimooncake)
-11. [google/perfetto](#11-googleperfetto)
-12. [Jetsku/KytyPS5](#12-jetskukytyps5)
-13. [nlohmann/json](#13-nlohmannjson)
+1. [bitcoin/bitcoin](#1-bitcoinbitcoin)
+2. [google/googletest](#2-googlegoogletest)
+3. [nlohmann/json](#3-nlohmannjson)
+4. [protocolbuffers/protobuf](#4-protocolbuffersprotobuf)
+5. [cloudflare/workerd](#5-cloudflareworkerd)
+6. [kunkundi/crossdesk](#6-kunkundicrossdesk)
+7. [carla-simulator/carla](#7-carla-simulatorcarla)
+8. [MrNeRF/LichtFeld-Studio](#8-mrnerflichtfeld-studio)
+9. [mg-chao/snow-shot](#9-mg-chaosnow-shot)
+10. [duckdb/duckdb](#10-duckdbduckdb)
 
 ---
 
 ## Trending Repositories
 
-### 1. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
+### 1. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
-![Stars](https://img.shields.io/badge/Stars-13,739-yellow) ![Forks](https://img.shields.io/badge/Forks-4,052-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-90,887-yellow) ![Forks](https://img.shields.io/badge/Forks-39,476-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
-**Description:** OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+**Description:** Bitcoin Core integration/staging tree
 
 **Stats:**
-- **Total Stars:** 13,739
-- **Forks:** 4,052
-- **Today:** 126 stars today
+- **Total Stars:** 90,887
+- **Forks:** 39,476
+- **Today:** 47 stars today
 - **Language:** C++
 
-**Built by:** [ilya-lavrenov](https://github.com/ilya-lavrenov), [rkazants](https://github.com/rkazants), [ilyachur](https://github.com/ilyachur), [mvafin](https://github.com/mvafin), [dependabot](https://github.com/dependabot)
+**Built by:** [laanwj](https://github.com/laanwj), [fanquake](https://github.com/fanquake), [achow101](https://github.com/achow101), [sipa](https://github.com/sipa), [hebasto](https://github.com/hebasto)
 
 ---
 
-### 2. [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)
+### 2. [google/googletest](https://github.com/google/googletest)
 
-![Stars](https://img.shields.io/badge/Stars-63,698-yellow) ![Forks](https://img.shields.io/badge/Forks-6,217-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-39,822-yellow) ![Forks](https://img.shields.io/badge/Forks-11,021-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
-**Description:** Tool for automatic PS5 executables porting to Linux and Windows
+**Description:** GoogleTest - Google Testing and Mocking Framework
 
 **Stats:**
-- **Total Stars:** 63,698
-- **Forks:** 6,217
-- **Today:** 86 stars today
+- **Total Stars:** 39,822
+- **Forks:** 11,021
+- **Today:** 8 stars today
 - **Language:** C++
 
-**Built by:** [oneandonlydean](https://github.com/oneandonlydean), [claude](https://github.com/claude), [adriadam10](https://github.com/adriadam10), [MarcZX10](https://github.com/MarcZX10), [boykopovar](https://github.com/boykopovar)
+**Built by:** [gennadiycivil](https://github.com/gennadiycivil), [derekmauro](https://github.com/derekmauro), [kuzkry](https://github.com/kuzkry), [copybara-github](https://github.com/copybara-github)
 
 ---
 
-### 3. [microsoft/BitNet](https://github.com/microsoft/BitNet)
+### 3. [nlohmann/json](https://github.com/nlohmann/json)
 
-![Stars](https://img.shields.io/badge/Stars-42,601-yellow) ![Forks](https://img.shields.io/badge/Forks-4,028-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-51,097-yellow) ![Forks](https://img.shields.io/badge/Forks-7,605-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
-**Description:** Official inference framework for 1-bit LLMs
+**Description:** JSON for Modern C++
 
 **Stats:**
-- **Total Stars:** 42,601
-- **Forks:** 4,028
-- **Today:** 12 stars today
+- **Total Stars:** 51,097
+- **Forks:** 7,605
+- **Today:** 20 stars today
 - **Language:** C++
 
-**Built by:** [potassiummmm](https://github.com/potassiummmm), [tsong-ms](https://github.com/tsong-ms), [younesbelkada](https://github.com/younesbelkada), [isHuangXin](https://github.com/isHuangXin), [XsquirrelC](https://github.com/XsquirrelC)
+**Built by:** [nlohmann](https://github.com/nlohmann), [dependabot](https://github.com/dependabot), [theodelrieu](https://github.com/theodelrieu), [falbrechtskirchinger](https://github.com/falbrechtskirchinger), [Teemperor](https://github.com/Teemperor)
 
 ---
 
-### 4. [carla-simulator/carla](https://github.com/carla-simulator/carla)
+### 4. [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf)
 
-![Stars](https://img.shields.io/badge/Stars-14,760-yellow) ![Forks](https://img.shields.io/badge/Forks-4,764-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-72,214-yellow) ![Forks](https://img.shields.io/badge/Forks-16,379-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+
+**Description:** Protocol Buffers - Google's data interchange format
+
+**Stats:**
+- **Total Stars:** 72,214
+- **Forks:** 16,379
+- **Today:** 4 stars today
+- **Language:** C++
+
+**Built by:** [protobuf-github-bot](https://github.com/protobuf-github-bot), [haberman](https://github.com/haberman), [protobuf-team-bot](https://github.com/protobuf-team-bot), [mkruskal-google](https://github.com/mkruskal-google), [xfxyjwf](https://github.com/xfxyjwf)
+
+---
+
+### 5. [cloudflare/workerd](https://github.com/cloudflare/workerd)
+
+![Stars](https://img.shields.io/badge/Stars-9,513-yellow) ![Forks](https://img.shields.io/badge/Forks-855-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+
+**Description:** The JavaScript / Wasm runtime that powers Cloudflare Workers
+
+**Stats:**
+- **Total Stars:** 9,513
+- **Forks:** 855
+- **Today:** 134 stars today
+- **Language:** C++
+
+**Built by:** [jasnell](https://github.com/jasnell), [kentonv](https://github.com/kentonv), [fhanau](https://github.com/fhanau), [anonrig](https://github.com/anonrig), [danlapid](https://github.com/danlapid)
+
+---
+
+### 6. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
+
+![Stars](https://img.shields.io/badge/Stars-11,591-yellow) ![Forks](https://img.shields.io/badge/Forks-1,279-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+
+**Description:** A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+**Stats:**
+- **Total Stars:** 11,591
+- **Forks:** 1,279
+- **Today:** 300 stars today
+- **Language:** C++
+
+**Built by:** [kunkundi](https://github.com/kunkundi), [Altairpaca](https://github.com/Altairpaca), [jihtsan](https://github.com/jihtsan), [NandaNg314](https://github.com/NandaNg314), [lamugu](https://github.com/lamugu)
+
+---
+
+### 7. [carla-simulator/carla](https://github.com/carla-simulator/carla)
+
+![Stars](https://img.shields.io/badge/Stars-14,765-yellow) ![Forks](https://img.shields.io/badge/Forks-4,765-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
 **Description:** Open-source simulator for autonomous driving research.
 
 **Stats:**
-- **Total Stars:** 14,760
-- **Forks:** 4,764
+- **Total Stars:** 14,765
+- **Forks:** 4,765
 - **Today:** 7 stars today
 - **Language:** C++
 
@@ -99,147 +144,51 @@
 
 ---
 
-### 5. [intrinsic-ai/intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core)
+### 8. [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio)
 
-![Stars](https://img.shields.io/badge/Stars-827-yellow) ![Forks](https://img.shields.io/badge/Forks-103-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-4,081-yellow) ![Forks](https://img.shields.io/badge/Forks-536-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
-**Description:** Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.
+**Description:** Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
 
 **Stats:**
-- **Total Stars:** 827
-- **Forks:** 103
-- **Today:** 1 star today
+- **Total Stars:** 4,081
+- **Forks:** 536
+- **Today:** 6 stars today
 - **Language:** C++
 
-**Built by:** [intrinsic-renovate](https://github.com/intrinsic-renovate), [feuerste](https://github.com/feuerste), [sgayda2](https://github.com/sgayda2), [sloretz](https://github.com/sloretz), [dgoel](https://github.com/dgoel)
+**Built by:** [MrNeRF](https://github.com/MrNeRF), [github-actions](https://github.com/github-actions), [francescofugazzi](https://github.com/francescofugazzi), [kmeirlaen](https://github.com/kmeirlaen), [miriameng](https://github.com/miriameng)
 
 ---
 
-### 6. [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
+### 9. [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)
 
-![Stars](https://img.shields.io/badge/Stars-16,418-yellow) ![Forks](https://img.shields.io/badge/Forks-1,967-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-8,196-yellow) ![Forks](https://img.shields.io/badge/Forks-559-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
-**Description:** Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages
+**Description:** Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。
 
 **Stats:**
-- **Total Stars:** 16,418
-- **Forks:** 1,967
-- **Today:** 22 stars today
+- **Total Stars:** 8,196
+- **Forks:** 559
+- **Today:** 84 stars today
 - **Language:** C++
 
-**Built by:** [csukuangfj](https://github.com/csukuangfj), [pkufool](https://github.com/pkufool), [Wasser1462](https://github.com/Wasser1462), [matiaslin](https://github.com/matiaslin), [ZhaoChaoqun](https://github.com/ZhaoChaoqun)
+**Built by:** [mg-chao](https://github.com/mg-chao), [ayangweb](https://github.com/ayangweb), [vladelaina](https://github.com/vladelaina), [doumao](https://github.com/doumao), [gaylong9](https://github.com/gaylong9)
 
 ---
 
-### 7. [gabime/spdlog](https://github.com/gabime/spdlog)
+### 10. [duckdb/duckdb](https://github.com/duckdb/duckdb)
 
-![Stars](https://img.shields.io/badge/Stars-29,900-yellow) ![Forks](https://img.shields.io/badge/Forks-5,335-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
+![Stars](https://img.shields.io/badge/Stars-43,731-yellow) ![Forks](https://img.shields.io/badge/Forks-4,251-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
 
-**Description:** Fast C++ logging library.
-
-**Stats:**
-- **Total Stars:** 29,900
-- **Forks:** 5,335
-- **Today:** 10 stars today
-- **Language:** C++
-
-**Built by:** [gabime](https://github.com/gabime), [Gabi120](https://github.com/Gabi120), [sylveon](https://github.com/sylveon), [DanielChabrowski](https://github.com/DanielChabrowski), [mguludag](https://github.com/mguludag)
-
----
-
-### 8. [incoai/splash](https://github.com/incoai/splash)
-
-![Stars](https://img.shields.io/badge/Stars-3,176-yellow) ![Forks](https://img.shields.io/badge/Forks-305-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
-
-**Description:** A local inference engine for Apple silicon, built around the model.
+**Description:** DuckDB is a high-performance analytical database system
 
 **Stats:**
-- **Total Stars:** 3,176
-- **Forks:** 305
-- **Today:** 22 stars today
+- **Total Stars:** 43,731
+- **Forks:** 4,251
+- **Today:** 66 stars today
 - **Language:** C++
 
-**Built by:** [jianc99](https://github.com/jianc99), [claude](https://github.com/claude), [zhijian-liu](https://github.com/zhijian-liu), [linson007](https://github.com/linson007), [liang2kl](https://github.com/liang2kl)
-
----
-
-### 9. [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)
-
-![Stars](https://img.shields.io/badge/Stars-1,802-yellow) ![Forks](https://img.shields.io/badge/Forks-538-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
-
-**Description:** Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.
-
-**Stats:**
-- **Total Stars:** 1,802
-- **Forks:** 538
-- **Today:** 57 stars today
-- **Language:** C++
-
-**Built by:** [hypery11](https://github.com/hypery11), [claude](https://github.com/claude), [vrs11](https://github.com/vrs11), [dmagyar](https://github.com/dmagyar), [deftdawg](https://github.com/deftdawg)
-
----
-
-### 10. [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)
-
-![Stars](https://img.shields.io/badge/Stars-7,190-yellow) ![Forks](https://img.shields.io/badge/Forks-1,570-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
-
-**Description:** Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
-
-**Stats:**
-- **Total Stars:** 7,190
-- **Forks:** 1,570
-- **Today:** 8 stars today
-- **Language:** C++
-
-**Built by:** [claude](https://github.com/claude), [stmatengss](https://github.com/stmatengss), [Aionw](https://github.com/Aionw), [alogfans](https://github.com/alogfans), [staryxchen](https://github.com/staryxchen)
-
----
-
-### 11. [google/perfetto](https://github.com/google/perfetto)
-
-![Stars](https://img.shields.io/badge/Stars-6,890-yellow) ![Forks](https://img.shields.io/badge/Forks-974-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
-
-**Description:** Production-grade client-side tracing, profiling, and analysis for complex software systems.
-
-**Stats:**
-- **Total Stars:** 6,890
-- **Forks:** 974
-- **Today:** 8 stars today
-- **Language:** C++
-
-**Built by:** [LalitMaganti](https://github.com/LalitMaganti), [primiano](https://github.com/primiano), [chromy](https://github.com/chromy), [fmayer](https://github.com/fmayer), [stevegolton](https://github.com/stevegolton)
-
----
-
-### 12. [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5)
-
-![Stars](https://img.shields.io/badge/Stars-657-yellow) ![Forks](https://img.shields.io/badge/Forks-67-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
-
-**Description:** Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.
-
-**Stats:**
-- **Total Stars:** 657
-- **Forks:** 67
-- **Today:** 1 star today
-- **Language:** C++
-
-**Built by:** [Nmzik](https://github.com/Nmzik), [claude](https://github.com/claude), [Jetsku](https://github.com/Jetsku), [shadowbeat070](https://github.com/shadowbeat070), [fxpw](https://github.com/fxpw)
-
----
-
-### 13. [nlohmann/json](https://github.com/nlohmann/json)
-
-![Stars](https://img.shields.io/badge/Stars-51,088-yellow) ![Forks](https://img.shields.io/badge/Forks-7,605-blue) ![Language](https://img.shields.io/badge/Language-C++-green)
-
-**Description:** JSON for Modern C++
-
-**Stats:**
-- **Total Stars:** 51,088
-- **Forks:** 7,605
-- **Today:** 20 stars today
-- **Language:** C++
-
-**Built by:** [nlohmann](https://github.com/nlohmann), [dependabot](https://github.com/dependabot), [theodelrieu](https://github.com/theodelrieu), [falbrechtskirchinger](https://github.com/falbrechtskirchinger), [Teemperor](https://github.com/Teemperor)
+**Built by:** [Mytherin](https://github.com/Mytherin), [Tishj](https://github.com/Tishj), [pdet](https://github.com/pdet), [hannes](https://github.com/hannes), [carlopi](https://github.com/carlopi)
 
 ---
 

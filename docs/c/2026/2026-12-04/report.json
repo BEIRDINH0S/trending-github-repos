@@ -2,223 +2,38 @@
   "metadata": {
     "date": "2026-12-04",
     "language": "c",
-    "total_repositories": 18,
-    "total_stars": 303163,
-    "total_forks": 69656,
+    "total_repositories": 13,
+    "total_stars": 195700,
+    "total_forks": 40823,
     "generated_by": "GitHub Trending Scraper",
     "format_version": "1.0"
   },
   "repositories": [
     {
       "rank": 1,
-      "name": "nginx/nginx",
-      "url": "https://github.com/nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
+      "name": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
-      "stars": 34351,
-      "forks": 8696,
-      "stars_today": "119 stars today",
+      "stars": 54641,
+      "forks": 6582,
+      "stars_today": "209 stars today",
       "built_by": [
-        "mdounin",
-        "arut",
-        "vl-homutov",
-        "VBart",
-        "pluknet"
+        "JustVugg",
+        "claude",
+        "ZacharyZcR",
+        "rudycelekli",
+        "monotophic"
       ]
     },
     {
       "rank": 2,
-      "name": "zephyrproject-rtos/zephyr",
-      "url": "https://github.com/zephyrproject-rtos/zephyr",
-      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
-      "language": "C",
-      "stars": 17253,
-      "forks": 10642,
-      "stars_today": "13 stars today",
-      "built_by": [
-        "nashif",
-        "jukkar",
-        "kartben",
-        "galak",
-        "gmarull"
-      ]
-    },
-    {
-      "rank": 3,
-      "name": "php/php-src",
-      "url": "https://github.com/php/php-src",
-      "description": "The PHP Interpreter",
-      "language": "C",
-      "stars": 41890,
-      "forks": 8548,
-      "stars_today": "6 stars today",
-      "built_by": [
-        "dstogov",
-        "nikic",
-        "weltling",
-        "cmb69",
-        "iliaal"
-      ]
-    },
-    {
-      "rank": 4,
-      "name": "LiberNT/LiberNT",
-      "url": "https://github.com/LiberNT/LiberNT",
-      "description": "A free Windows-compatible Operating System",
-      "language": "C",
-      "stars": 2573,
-      "forks": 150,
-      "stars_today": "31 stars today",
-      "built_by": [
-        "ahmedarif193",
-        "tkreuzer",
-        "AmineKhaldi",
-        "EricKohl",
-        "HBelusca"
-      ]
-    },
-    {
-      "rank": 5,
-      "name": "CroqueMr/libreelec-CB1",
-      "url": "https://github.com/CroqueMr/libreelec-CB1",
-      "description": "LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu-ray menus for Intel, AMD and NVIDIA.",
-      "language": "Python",
-      "stars": 482,
-      "forks": 41,
-      "stars_today": "5 stars today",
-      "built_by": [
-        "heitbaum",
-        "CroqueMr",
-        "codex",
-        "cb1",
-        "chewitt"
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "meta/zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
-      "language": "C",
-      "stars": 28452,
-      "forks": 2736,
-      "stars_today": "27 stars today",
-      "built_by": [
-        "Cyan4973",
-        "terrelln",
-        "inikep",
-        "felixhandte",
-        "stellamplau"
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "semgrep/semgrep",
-      "url": "https://github.com/semgrep/semgrep",
-      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
-      "language": "C",
-      "stars": 18175,
-      "forks": 1238,
-      "stars_today": "26 stars today",
-      "built_by": [
-        "aryx",
-        "IagoAbal",
-        "brendongo",
-        "nmote",
-        "semgrep-ci"
-      ]
-    },
-    {
-      "rank": 8,
-      "name": "madler/zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
-      "language": "C",
-      "stars": 7326,
-      "forks": 2933,
-      "stars_today": "11 stars today",
-      "built_by": [
-        "madler",
-        "nmoinvaz",
-        "reytchison",
-        "Chi-Iroh",
-        "DimitriPapadopoulos"
-      ]
-    },
-    {
-      "rank": 9,
-      "name": "espressif/esp-idf",
-      "url": "https://github.com/espressif/esp-idf",
-      "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
-      "language": "C",
-      "stars": 19669,
-      "forks": 8639,
-      "stars_today": "10 stars today",
-      "built_by": [
-        "igrr",
-        "projectgus",
-        "suda-morris",
-        "jack0c",
-        "mahavirj"
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "ESPARGOS/esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "stars": 1417,
-      "forks": 208,
-      "stars_today": "5 stars today",
-      "built_by": [
-        "Jeija",
-        "14sea",
-        "zodoczi",
-        "claude"
-      ]
-    },
-    {
-      "rank": 11,
-      "name": "Crementif/BotW-BetterVR",
-      "url": "https://github.com/Crementif/BotW-BetterVR",
-      "description": "A project aimed at providing a better PC VR mode for BotW using the Cemu emulator",
-      "language": "C",
-      "stars": 1718,
-      "forks": 220,
-      "stars_today": "1 star today",
-      "built_by": [
-        "Crementif",
-        "Holydh",
-        "elliotttate",
-        "FirEmerald"
-      ]
-    },
-    {
-      "rank": 12,
-      "name": "pgvector/pgvector",
-      "url": "https://github.com/pgvector/pgvector",
-      "description": "Open-source vector similarity search for Postgres",
-      "language": "C",
-      "stars": 23921,
-      "forks": 1420,
-      "stars_today": "10 stars today",
-      "built_by": [
-        "ankane",
-        "hlinnaka",
-        "jkatz",
-        "Waterpine",
-        "lychen0618"
-      ]
-    },
-    {
-      "rank": 13,
       "name": "openssl/openssl",
       "url": "https://github.com/openssl/openssl",
       "description": "General purpose TLS and crypto library",
       "language": "C",
-      "stars": 31618,
-      "forks": 11677,
+      "stars": 31626,
+      "forks": 11679,
       "stars_today": "14 stars today",
       "built_by": [
         "levitte",
@@ -229,87 +44,189 @@
       ]
     },
     {
-      "rank": 14,
-      "name": "hathach/tinyusb",
-      "url": "https://github.com/hathach/tinyusb",
-      "description": "An open source cross-platform USB stack for embedded system",
+      "rank": 3,
+      "name": "meta/zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
-      "stars": 7319,
-      "forks": 1595,
-      "stars_today": "4 stars today",
+      "stars": 28464,
+      "forks": 2737,
+      "stars_today": "27 stars today",
       "built_by": [
-        "hathach",
-        "HiFiPhile",
+        "Cyan4973",
+        "terrelln",
+        "inikep",
+        "felixhandte",
+        "stellamplau"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "xiaojieonly/Ehviewer_CN_SXJ",
+      "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
+      "description": "ehviewer，用爱发电，快乐前行",
+      "language": "C",
+      "stars": 29908,
+      "forks": 804,
+      "stars_today": "42 stars today",
+      "built_by": [
+        "xiaojieonly",
+        "UjuiUjuMandan",
+        "Maoweicao",
+        "wyapx",
+        "zhao-ng327"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "InterceptSuite/ProxyBridge",
+      "url": "https://github.com/InterceptSuite/ProxyBridge",
+      "description": "Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic",
+      "language": "C",
+      "stars": 7558,
+      "forks": 479,
+      "stars_today": "22 stars today",
+      "built_by": [
+        "Anof-cyber",
         "claude",
-        "pigrew",
-        "kkitayam"
+        "1rhino2",
+        "github-advanced-security"
       ]
     },
     {
-      "rank": 15,
-      "name": "libretro/RetroArch",
-      "url": "https://github.com/libretro/RetroArch",
-      "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
+      "rank": 6,
+      "name": "facebookincubator/muse-gadget-sdk",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
       "language": "C",
-      "stars": 14776,
-      "forks": 2404,
-      "stars_today": "11 stars today",
+      "stars": 2999,
+      "forks": 718,
+      "stars_today": "19 stars today",
       "built_by": [
-        "inactive123",
-        "LibretroAdmin",
-        "Themaister",
-        "andres-asm"
+        "anantn",
+        "claude",
+        "jerpay-meta",
+        "shaeberling",
+        "gpulkitg"
       ]
     },
     {
-      "rank": 16,
-      "name": "ImageMagick/ImageMagick",
-      "url": "https://github.com/ImageMagick/ImageMagick",
-      "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
+      "rank": 7,
+      "name": "containers/bubblewrap",
+      "url": "https://github.com/containers/bubblewrap",
+      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
-      "stars": 17996,
-      "forks": 1729,
-      "stars_today": "4 stars today",
-      "built_by": [
-        "dlemstra",
-        "dependabot",
-        "glennrp",
-        "urban-warrior",
-        "reaperhulk"
-      ]
-    },
-    {
-      "rank": 17,
-      "name": "libsdl-org/SDL",
-      "url": "https://github.com/libsdl-org/SDL",
-      "description": "Simple DirectMedia Layer",
-      "language": "C",
-      "stars": 17127,
-      "forks": 3204,
+      "stars": 9734,
+      "forks": 426,
       "stars_today": "13 stars today",
       "built_by": [
-        "slouken",
-        "icculus",
-        "madebr",
-        "sezero",
-        "SDLWikiBot"
+        "smcv",
+        "alexlarsson",
+        "cgwalters",
+        "giuseppe",
+        "pwithnall"
       ]
     },
     {
-      "rank": 18,
-      "name": "flipperdevices/flipperzero-firmware",
-      "url": "https://github.com/flipperdevices/flipperzero-firmware",
-      "description": "Flipper Zero firmware source code",
+      "rank": 8,
+      "name": "sonic-net/sonic-buildimage",
+      "url": "https://github.com/sonic-net/sonic-buildimage",
+      "description": "Scripts which perform an installable binary image build for SONiC",
       "language": "C",
-      "stars": 17100,
-      "forks": 3576,
-      "stars_today": "14 stars today",
+      "stars": 1046,
+      "forks": 2030,
+      "stars_today": "1 star today",
       "built_by": [
-        "skotopes",
-        "hedger",
-        "DrZlo13",
-        "gornekich",
-        "glitchcore"
+        "mssonicbld",
+        "lguohan",
+        "jleveque",
+        "securely1g",
+        "qiluo-msft"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "mcu-tools/mcuboot",
+      "url": "https://github.com/mcu-tools/mcuboot",
+      "description": "Secure boot for 32-bit Microcontrollers!",
+      "language": "C",
+      "stars": 2223,
+      "forks": 1058,
+      "stars_today": "1 star today",
+      "built_by": [
+        "d3zd3z",
+        "utzig",
+        "nordicjm",
+        "de-nordic",
+        "nvlsianpu"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "FRRouting/frr",
+      "url": "https://github.com/FRRouting/frr",
+      "description": "The FRRouting Protocol Suite",
+      "language": "C",
+      "stars": 4403,
+      "forks": 1705,
+      "stars_today": "2 stars today",
+      "built_by": [
+        "donaldsharp",
+        "ton31337",
+        "eqvinox",
+        "riw777",
+        "qlyoung"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "apache/nuttx",
+      "url": "https://github.com/apache/nuttx",
+      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
+      "language": "C",
+      "stars": 4147,
+      "forks": 1802,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "gregory-nutt",
+        "xiaoxiang781216",
+        "raiden00pl",
+        "anchao",
+        "yamt"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "zephyrproject-rtos/zephyr",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
+      "language": "C",
+      "stars": 17254,
+      "forks": 10650,
+      "stars_today": "13 stars today",
+      "built_by": [
+        "nashif",
+        "jukkar",
+        "kartben",
+        "galak",
+        "gmarull"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 1697,
+      "forks": 153,
+      "stars_today": "59 stars today",
+      "built_by": [
+        "Gamer92000",
+        "claude",
+        "Nt-f",
+        "borky",
+        "MDJGyurgeiz"
       ]
     }
   ]

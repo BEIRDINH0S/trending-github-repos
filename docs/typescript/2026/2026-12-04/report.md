@@ -8,323 +8,306 @@
 ## Summary
 
 - **Date:** 2026-12-04
-- **Total Repositories:** 18
-- **Total Stars:** 1,096,253
-- **Total Forks:** 109,060
+- **Total Repositories:** 17
+- **Total Stars:** 526,859
+- **Total Forks:** 56,971
 - **Language:** Typescript
 
 ---
 
 ## Table of Contents
 
-1. [cursor/plugins](#1-cursorplugins)
-2. [firecrawl/firecrawl](#2-firecrawlfirecrawl)
-3. [google-labs-code/stitch-skills](#3-google-labs-codestitch-skills)
-4. [toeverything/AFFiNE](#4-toeverythingaffine)
-5. [bendlang/bend](#5-bendlangbend)
-6. [appwrite/appwrite](#6-appwriteappwrite)
-7. [mastra-ai/mastra](#7-mastra-aimastra)
-8. [tianma-if/edgeever](#8-tianma-ifedgeever)
-9. [twentyhq/twenty](#9-twentyhqtwenty)
-10. [hieunc229/mailflare](#10-hieunc229mailflare)
-11. [colbymchenry/codegraph](#11-colbymchenrycodegraph)
-12. [visgl/deck.gl](#12-visgldeck.gl)
-13. [Fission-AI/OpenSpec](#13-fission-aiopenspec)
-14. [solidjs/solid](#14-solidjssolid)
-15. [NYLLON-SOFTWARE/SignuDoc](#15-nyllon-softwaresignudoc)
-16. [croffasia/itsaplan](#16-croffasiaitsaplan)
-17. [anomalyco/opencode](#17-anomalycoopencode)
-18. [earendil-works/pi](#18-earendil-workspi)
+1. [thesysdev/openui](#1-thesysdevopenui)
+2. [Infisical/infisical](#2-infisicalinfisical)
+3. [cursor/plugins](#3-cursorplugins)
+4. [ChromeDevTools/chrome-devtools-mcp](#4-chromedevtoolschrome-devtools-mcp)
+5. [TauricResearch/TradingAgents](#5-tauricresearchtradingagents)
+6. [CopilotKit/CopilotKit](#6-copilotkitcopilotkit)
+7. [stablyai/orca](#7-stablyaiorca)
+8. [meta/astryx](#8-metaastryx)
+9. [margelo/nitro-ui](#9-margelonitro-ui)
+10. [e2e-inc/e2e](#10-e2e-ince2e)
+11. [likec4/likec4](#11-likec4likec4)
+12. [flyhero/antumi](#12-flyheroantumi)
+13. [hieunc229/mailflare](#13-hieunc229mailflare)
+14. [Hao0321/Editkin](#14-hao0321editkin)
+15. [pmndrs/react-three-rapier](#15-pmndrsreact-three-rapier)
+16. [deepcoldy/botmux](#16-deepcoldybotmux)
+17. [WhiteTowerAI/ohmygame](#17-whitetoweraiohmygame)
 
 ---
 
 ## Trending Repositories
 
-### 1. [cursor/plugins](https://github.com/cursor/plugins)
+### 1. [thesysdev/openui](https://github.com/thesysdev/openui)
 
-![Stars](https://img.shields.io/badge/Stars-21,365-yellow) ![Forks](https://img.shields.io/badge/Forks-2,532-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-16,778-yellow) ![Forks](https://img.shields.io/badge/Forks-1,154-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+
+**Description:** The Open Standard for Generative UI
+
+**Stats:**
+- **Total Stars:** 16,778
+- **Forks:** 1,154
+- **Today:** 222 stars today
+- **Language:** TypeScript
+
+**Built by:** [i-subham23](https://github.com/i-subham23), [AbhinRustagi](https://github.com/AbhinRustagi), [claude](https://github.com/claude), [ankit-thesys](https://github.com/ankit-thesys), [zahlekhan](https://github.com/zahlekhan)
+
+---
+
+### 2. [Infisical/infisical](https://github.com/Infisical/infisical)
+
+![Stars](https://img.shields.io/badge/Stars-31,117-yellow) ![Forks](https://img.shields.io/badge/Forks-2,525-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+
+**Description:** Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+**Stats:**
+- **Total Stars:** 31,117
+- **Forks:** 2,525
+- **Today:** 102 stars today
+- **Language:** TypeScript
+
+**Built by:** [varonix0](https://github.com/varonix0), [maidul98](https://github.com/maidul98), [akhilmhdh](https://github.com/akhilmhdh), [scott-ray-wilson](https://github.com/scott-ray-wilson), [sheensantoscapadngan](https://github.com/sheensantoscapadngan)
+
+---
+
+### 3. [cursor/plugins](https://github.com/cursor/plugins)
+
+![Stars](https://img.shields.io/badge/Stars-21,527-yellow) ![Forks](https://img.shields.io/badge/Forks-2,585-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
 **Description:** Cursor plugin specification and official plugins
 
 **Stats:**
-- **Total Stars:** 21,365
-- **Forks:** 2,532
-- **Today:** 290 stars today
+- **Total Stars:** 21,527
+- **Forks:** 2,585
+- **Today:** 279 stars today
 - **Language:** TypeScript
 
 **Built by:** [cursoragent](https://github.com/cursoragent), [poteto](https://github.com/poteto), [djiang-jq](https://github.com/djiang-jq), [minupalaniappan](https://github.com/minupalaniappan), [ericzakariasson](https://github.com/ericzakariasson)
 
 ---
 
-### 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### 4. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-![Stars](https://img.shields.io/badge/Stars-216,234-yellow) ![Forks](https://img.shields.io/badge/Forks-11,537-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-60,462-yellow) ![Forks](https://img.shields.io/badge/Forks-4,862-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+**Description:** Chrome DevTools for coding agents
 
 **Stats:**
-- **Total Stars:** 216,234
-- **Forks:** 11,537
-- **Today:** 966 stars today
+- **Total Stars:** 60,462
+- **Forks:** 4,862
+- **Today:** 156 stars today
 - **Language:** TypeScript
 
-**Built by:** [nickscamara](https://github.com/nickscamara), [mogery](https://github.com/mogery), [rafaelsideguide](https://github.com/rafaelsideguide), [abimaelmartell](https://github.com/abimaelmartell), [claude](https://github.com/claude)
+**Built by:** [OrKoN](https://github.com/OrKoN), [dependabot](https://github.com/dependabot), [Lightning00Blade](https://github.com/Lightning00Blade), [yulunz](https://github.com/yulunz), [browser-automation-bot](https://github.com/browser-automation-bot)
 
 ---
 
-### 3. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+### 5. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
-![Stars](https://img.shields.io/badge/Stars-16,109-yellow) ![Forks](https://img.shields.io/badge/Forks-1,845-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-124,777-yellow) ![Forks](https://img.shields.io/badge/Forks-23,853-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+**Description:** TradingAgents: Towards Agentic Finance Research
 
 **Stats:**
-- **Total Stars:** 16,109
-- **Forks:** 1,845
-- **Today:** 490 stars today
+- **Total Stars:** 124,777
+- **Forks:** 23,853
+- **Today:** 212 stars today
 - **Language:** TypeScript
 
-**Built by:** [JLXIA](https://github.com/JLXIA), [davideast](https://github.com/davideast), [rudycelekli](https://github.com/rudycelekli), [Emp1500](https://github.com/Emp1500), [dalmaer](https://github.com/dalmaer)
+**Built by:** [Yijia-Xiao](https://github.com/Yijia-Xiao), [EdwardoSunny](https://github.com/EdwardoSunny), [CadeYu](https://github.com/CadeYu), [luohy15](https://github.com/luohy15), [claude](https://github.com/claude)
 
 ---
 
-### 4. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
+### 6. [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)
 
-![Stars](https://img.shields.io/badge/Stars-82,135-yellow) ![Forks](https://img.shields.io/badge/Forks-6,167-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-39,133-yellow) ![Forks](https://img.shields.io/badge/Forks-4,883-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
+**Description:** The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
 
 **Stats:**
-- **Total Stars:** 82,135
-- **Forks:** 6,167
-- **Today:** 446 stars today
+- **Total Stars:** 39,133
+- **Forks:** 4,883
+- **Today:** 22 stars today
 - **Language:** TypeScript
 
-**Built by:** [darkskygit](https://github.com/darkskygit), [pengx17](https://github.com/pengx17), [JimmFly](https://github.com/JimmFly), [renovate](https://github.com/renovate), [EYHN](https://github.com/EYHN)
+**Built by:** [jpr5](https://github.com/jpr5), [claude](https://github.com/claude), [BenTaylorDev](https://github.com/BenTaylorDev), [tylerslaton](https://github.com/tylerslaton), [AlemTuzlak](https://github.com/AlemTuzlak)
 
 ---
 
-### 5. [bendlang/bend](https://github.com/bendlang/bend)
+### 7. [stablyai/orca](https://github.com/stablyai/orca)
 
-![Stars](https://img.shields.io/badge/Stars-26,166-yellow) ![Forks](https://img.shields.io/badge/Forks-845-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-155,718-yellow) ![Forks](https://img.shields.io/badge/Forks-9,997-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh
+**Description:** Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 **Stats:**
-- **Total Stars:** 26,166
-- **Forks:** 845
-- **Today:** 25 stars today
+- **Total Stars:** 155,718
+- **Forks:** 9,997
+- **Today:** 2,417 stars today
 - **Language:** TypeScript
 
-**Built by:** [VictorTaelin](https://github.com/VictorTaelin), [nicolas-abril](https://github.com/nicolas-abril), [LunaAmora](https://github.com/LunaAmora), [claude](https://github.com/claude), [Lorenzobattistela](https://github.com/Lorenzobattistela)
+**Built by:** [nwparker](https://github.com/nwparker), [brennanb2025](https://github.com/brennanb2025), [OrcaWin](https://github.com/OrcaWin), [AmethystLiang](https://github.com/AmethystLiang), [Jinwoo-H](https://github.com/Jinwoo-H)
 
 ---
 
-### 6. [appwrite/appwrite](https://github.com/appwrite/appwrite)
+### 8. [meta/astryx](https://github.com/meta/astryx)
 
-![Stars](https://img.shields.io/badge/Stars-58,815-yellow) ![Forks](https://img.shields.io/badge/Forks-5,923-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-34,865-yellow) ![Forks](https://img.shields.io/badge/Forks-2,715-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+**Description:** An open source design system that's fully customizable and agent ready
 
 **Stats:**
-- **Total Stars:** 58,815
-- **Forks:** 5,923
-- **Today:** 59 stars today
+- **Total Stars:** 34,865
+- **Forks:** 2,715
+- **Today:** 269 stars today
 - **Language:** TypeScript
 
-**Built by:** [eldadfux](https://github.com/eldadfux), [abnegate](https://github.com/abnegate), [ChiragAgg5k](https://github.com/ChiragAgg5k), [claude](https://github.com/claude), [lohanidamodar](https://github.com/lohanidamodar)
+**Built by:** [github-actions](https://github.com/github-actions), [cixzhang](https://github.com/cixzhang), [josephfarina](https://github.com/josephfarina), [rubyycheung](https://github.com/rubyycheung), [vjeux](https://github.com/vjeux)
 
 ---
 
-### 7. [mastra-ai/mastra](https://github.com/mastra-ai/mastra)
+### 9. [margelo/nitro-ui](https://github.com/margelo/nitro-ui)
 
-![Stars](https://img.shields.io/badge/Stars-30,000-yellow) ![Forks](https://img.shields.io/badge/Forks-3,173-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-1,571-yellow) ![Forks](https://img.shields.io/badge/Forks-52-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** Mastra is the modern TypeScript framework for AI-powered applications and agents.
+**Description:** Build native iOS and Android apps with React and TypeScript.
 
 **Stats:**
-- **Total Stars:** 30,000
-- **Forks:** 3,173
-- **Today:** 27 stars today
+- **Total Stars:** 1,571
+- **Forks:** 52
+- **Today:** 120 stars today
 - **Language:** TypeScript
 
-**Built by:** [abhiaiyer91](https://github.com/abhiaiyer91), [mastra-platform](https://github.com/mastra-platform), [dane-ai-mastra](https://github.com/dane-ai-mastra), [wardpeet](https://github.com/wardpeet), [adeleke5140](https://github.com/adeleke5140)
+**Built by:** [mrousavy](https://github.com/mrousavy), [hannojg](https://github.com/hannojg), [DaveyEke](https://github.com/DaveyEke), [lauridskern](https://github.com/lauridskern), [riteshshukla04](https://github.com/riteshshukla04)
 
 ---
 
-### 8. [tianma-if/edgeever](https://github.com/tianma-if/edgeever)
+### 10. [e2e-inc/e2e](https://github.com/e2e-inc/e2e)
 
-![Stars](https://img.shields.io/badge/Stars-3,933-yellow) ![Forks](https://img.shields.io/badge/Forks-2,024-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-14,748-yellow) ![Forks](https://img.shields.io/badge/Forks-829-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.
+**Description:** Next generation e2e testing framework for web and mobile apps.
 
 **Stats:**
-- **Total Stars:** 3,933
-- **Forks:** 2,024
-- **Today:** 27 stars today
+- **Total Stars:** 14,748
+- **Forks:** 829
+- **Today:** 96 stars today
 - **Language:** TypeScript
 
-**Built by:** [tianma-if](https://github.com/tianma-if), [sivdead](https://github.com/sivdead), [dkoryto](https://github.com/dkoryto), [claude](https://github.com/claude), [yulei666](https://github.com/yulei666)
+**Built by:** [okwasniewski](https://github.com/okwasniewski), [claude](https://github.com/claude), [kacperkapusciak](https://github.com/kacperkapusciak), [kdy1](https://github.com/kdy1), [KrzysztofMoch](https://github.com/KrzysztofMoch)
 
 ---
 
-### 9. [twentyhq/twenty](https://github.com/twentyhq/twenty)
+### 11. [likec4/likec4](https://github.com/likec4/likec4)
 
-![Stars](https://img.shields.io/badge/Stars-61,864-yellow) ![Forks](https://img.shields.io/badge/Forks-10,286-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-6,419-yellow) ![Forks](https://img.shields.io/badge/Forks-463-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** The open alternative to Salesforce, designed for AI.
+**Description:** Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code
 
 **Stats:**
-- **Total Stars:** 61,864
-- **Forks:** 10,286
-- **Today:** 50 stars today
+- **Total Stars:** 6,419
+- **Forks:** 463
+- **Today:** 112 stars today
 - **Language:** TypeScript
 
-**Built by:** [charlesBochet](https://github.com/charlesBochet), [FelixMalfait](https://github.com/FelixMalfait), [github-actions](https://github.com/github-actions), [bosiraphael](https://github.com/bosiraphael), [martmull](https://github.com/martmull)
+**Built by:** [davydkov](https://github.com/davydkov), [renovate](https://github.com/renovate), [claude](https://github.com/claude), [sraphaz](https://github.com/sraphaz), [cursoragent](https://github.com/cursoragent)
 
 ---
 
-### 10. [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
+### 12. [flyhero/antumi](https://github.com/flyhero/antumi)
 
-![Stars](https://img.shields.io/badge/Stars-8,607-yellow) ![Forks](https://img.shields.io/badge/Forks-1,559-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-875-yellow) ![Forks](https://img.shields.io/badge/Forks-121-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+
+**Description:** 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
+
+**Stats:**
+- **Total Stars:** 875
+- **Forks:** 121
+- **Today:** 190 stars today
+- **Language:** TypeScript
+
+**Built by:** [flyhero](https://github.com/flyhero), [claude](https://github.com/claude), [EchoanH](https://github.com/EchoanH), [urzeye](https://github.com/urzeye), [cursoragent](https://github.com/cursoragent)
+
+---
+
+### 13. [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
+
+![Stars](https://img.shields.io/badge/Stars-8,650-yellow) ![Forks](https://img.shields.io/badge/Forks-1,566-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
 **Description:** Email and Workspace, open-source for Professionals and Teams
 
 **Stats:**
-- **Total Stars:** 8,607
-- **Forks:** 1,559
-- **Today:** 176 stars today
+- **Total Stars:** 8,650
+- **Forks:** 1,566
+- **Today:** 108 stars today
 - **Language:** TypeScript
 
 **Built by:** [hieunc229](https://github.com/hieunc229), [claude](https://github.com/claude), [bobmcdonald0](https://github.com/bobmcdonald0), [ssthormess](https://github.com/ssthormess), [cankirca](https://github.com/cankirca)
 
 ---
 
-### 11. [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
+### 14. [Hao0321/Editkin](https://github.com/Hao0321/Editkin)
 
-![Stars](https://img.shields.io/badge/Stars-79,502-yellow) ![Forks](https://img.shields.io/badge/Forks-5,317-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-653-yellow) ![Forks](https://img.shields.io/badge/Forks-84-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
+**Description:** Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands
 
 **Stats:**
-- **Total Stars:** 79,502
-- **Forks:** 5,317
-- **Today:** 83 stars today
+- **Total Stars:** 653
+- **Forks:** 84
+- **Today:** 116 stars today
 - **Language:** TypeScript
 
-**Built by:** [colbymchenry](https://github.com/colbymchenry), [claude](https://github.com/claude), [github-actions](https://github.com/github-actions), [maxmilian](https://github.com/maxmilian), [inth3shadows](https://github.com/inth3shadows)
+**Built by:** [Hao0321](https://github.com/Hao0321), [YueyuHoshizora](https://github.com/YueyuHoshizora)
 
 ---
 
-### 12. [visgl/deck.gl](https://github.com/visgl/deck.gl)
+### 15. [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier)
 
-![Stars](https://img.shields.io/badge/Stars-14,860-yellow) ![Forks](https://img.shields.io/badge/Forks-2,315-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-1,986-yellow) ![Forks](https://img.shields.io/badge/Forks-155-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** WebGL2 powered visualization framework
+**Description:** 🤺 Rapier physics in React
 
 **Stats:**
-- **Total Stars:** 14,860
-- **Forks:** 2,315
-- **Today:** 5 stars today
+- **Total Stars:** 1,986
+- **Forks:** 155
+- **Today:** 76 stars today
 - **Language:** TypeScript
 
-**Built by:** [Pessimistress](https://github.com/Pessimistress), [ibgreen](https://github.com/ibgreen), [felixpalmer](https://github.com/felixpalmer), [chrisgervang](https://github.com/chrisgervang), [1chandu](https://github.com/1chandu)
+**Built by:** [wiledal](https://github.com/wiledal), [github-actions](https://github.com/github-actions), [isaac-mason](https://github.com/isaac-mason), [dependabot](https://github.com/dependabot), [driescroons](https://github.com/driescroons)
 
 ---
 
-### 13. [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
+### 16. [deepcoldy/botmux](https://github.com/deepcoldy/botmux)
 
-![Stars](https://img.shields.io/badge/Stars-76,360-yellow) ![Forks](https://img.shields.io/badge/Forks-5,248-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-2,309-yellow) ![Forks](https://img.shields.io/badge/Forks-518-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** Spec-driven development (SDD) for AI coding assistants.
+**Description:** Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-streaming CLI session
 
 **Stats:**
-- **Total Stars:** 76,360
-- **Forks:** 5,248
-- **Today:** 81 stars today
+- **Total Stars:** 2,309
+- **Forks:** 518
+- **Today:** 20 stars today
 - **Language:** TypeScript
 
-**Built by:** [TabishB](https://github.com/TabishB), [clay-good](https://github.com/clay-good), [claude](https://github.com/claude), [github-actions](https://github.com/github-actions), [dependabot](https://github.com/dependabot)
+**Built by:** [deepcoldy](https://github.com/deepcoldy), [claude](https://github.com/claude), [sensuossss](https://github.com/sensuossss), [Han-wangyu](https://github.com/Han-wangyu), [xu4wang](https://github.com/xu4wang)
 
 ---
 
-### 14. [solidjs/solid](https://github.com/solidjs/solid)
+### 17. [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame)
 
-![Stars](https://img.shields.io/badge/Stars-37,084-yellow) ![Forks](https://img.shields.io/badge/Forks-1,234-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
+![Stars](https://img.shields.io/badge/Stars-5,271-yellow) ![Forks](https://img.shields.io/badge/Forks-609-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
 
-**Description:** A declarative, efficient, and flexible JavaScript library for building user interfaces.
-
-**Stats:**
-- **Total Stars:** 37,084
-- **Forks:** 1,234
-- **Today:** 18 stars today
-- **Language:** TypeScript
-
-**Built by:** [ryansolid](https://github.com/ryansolid), [cursoragent](https://github.com/cursoragent), [claude](https://github.com/claude), [brenelz](https://github.com/brenelz)
-
----
-
-### 15. [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc)
-
-![Stars](https://img.shields.io/badge/Stars-4,004-yellow) ![Forks](https://img.shields.io/badge/Forks-884-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
-
-**Description:** Open-source document signature platform. Not affiliated with DocuSign.
+**Description:** The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.
 
 **Stats:**
-- **Total Stars:** 4,004
-- **Forks:** 884
-- **Today:** 44 stars today
+- **Total Stars:** 5,271
+- **Forks:** 609
+- **Today:** 282 stars today
 - **Language:** TypeScript
 
-**Built by:** [claude](https://github.com/claude), [kropdx](https://github.com/kropdx), [mvanhorn](https://github.com/mvanhorn), [njarrar](https://github.com/njarrar), [richardreeze](https://github.com/richardreeze)
-
----
-
-### 16. [croffasia/itsaplan](https://github.com/croffasia/itsaplan)
-
-![Stars](https://img.shields.io/badge/Stars-2,860-yellow) ![Forks](https://img.shields.io/badge/Forks-384-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
-
-**Description:** ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
-
-**Stats:**
-- **Total Stars:** 2,860
-- **Forks:** 384
-- **Today:** 23 stars today
-- **Language:** TypeScript
-
-**Built by:** [croffasia](https://github.com/croffasia), [pasqualtroncone](https://github.com/pasqualtroncone), [grootbro](https://github.com/grootbro), [github-actions](https://github.com/github-actions), [OthmanAdi](https://github.com/OthmanAdi)
-
----
-
-### 17. [anomalyco/opencode](https://github.com/anomalyco/opencode)
-
-![Stars](https://img.shields.io/badge/Stars-230,880-yellow) ![Forks](https://img.shields.io/badge/Forks-31,539-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
-
-**Description:** The open source coding agent.
-
-**Stats:**
-- **Total Stars:** 230,880
-- **Forks:** 31,539
-- **Today:** 251 stars today
-- **Language:** TypeScript
-
-**Built by:** [rekram1-node](https://github.com/rekram1-node), [thdxr](https://github.com/thdxr), [adamdotdevin](https://github.com/adamdotdevin), [opencode-agent](https://github.com/opencode-agent), [kitlangton](https://github.com/kitlangton)
-
----
-
-### 18. [earendil-works/pi](https://github.com/earendil-works/pi)
-
-![Stars](https://img.shields.io/badge/Stars-125,475-yellow) ![Forks](https://img.shields.io/badge/Forks-16,248-blue) ![Language](https://img.shields.io/badge/Language-TypeScript-green)
-
-**Description:** AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-
-**Stats:**
-- **Total Stars:** 125,475
-- **Forks:** 16,248
-- **Today:** 215 stars today
-- **Language:** TypeScript
-
-**Built by:** [badlogic](https://github.com/badlogic), [mitsuhiko](https://github.com/mitsuhiko), [davidbrai](https://github.com/davidbrai), [christianklotz](https://github.com/christianklotz), [cristinaponcela](https://github.com/cristinaponcela)
+**Built by:** [dogxii](https://github.com/dogxii), [dihuangdh](https://github.com/dihuangdh), [xinyang6879](https://github.com/xinyang6879), [claude](https://github.com/claude), [82228](https://github.com/82228)
 
 ---
 

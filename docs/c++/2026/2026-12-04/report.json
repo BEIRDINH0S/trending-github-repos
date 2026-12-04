@@ -2,72 +2,122 @@
   "metadata": {
     "date": "2026-12-04",
     "language": "c++",
-    "total_repositories": 13,
-    "total_stars": 252746,
-    "total_forks": 37525,
+    "total_repositories": 10,
+    "total_stars": 345897,
+    "total_forks": 86726,
     "generated_by": "GitHub Trending Scraper",
     "format_version": "1.0"
   },
   "repositories": [
     {
       "rank": 1,
-      "name": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 13739,
-      "forks": 4052,
-      "stars_today": "126 stars today",
+      "stars": 90887,
+      "forks": 39476,
+      "stars_today": "47 stars today",
       "built_by": [
-        "ilya-lavrenov",
-        "rkazants",
-        "ilyachur",
-        "mvafin",
-        "dependabot"
+        "laanwj",
+        "fanquake",
+        "achow101",
+        "sipa",
+        "hebasto"
       ]
     },
     {
       "rank": 2,
-      "name": "boykopovar/AnyPS5",
-      "url": "https://github.com/boykopovar/AnyPS5",
-      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "name": "google/googletest",
+      "url": "https://github.com/google/googletest",
+      "description": "GoogleTest - Google Testing and Mocking Framework",
       "language": "C++",
-      "stars": 63698,
-      "forks": 6217,
-      "stars_today": "86 stars today",
+      "stars": 39822,
+      "forks": 11021,
+      "stars_today": "8 stars today",
       "built_by": [
-        "oneandonlydean",
-        "claude",
-        "adriadam10",
-        "MarcZX10",
-        "boykopovar"
+        "gennadiycivil",
+        "derekmauro",
+        "kuzkry",
+        "copybara-github"
       ]
     },
     {
       "rank": 3,
-      "name": "microsoft/BitNet",
-      "url": "https://github.com/microsoft/BitNet",
-      "description": "Official inference framework for 1-bit LLMs",
+      "name": "nlohmann/json",
+      "url": "https://github.com/nlohmann/json",
+      "description": "JSON for Modern C++",
       "language": "C++",
-      "stars": 42601,
-      "forks": 4028,
-      "stars_today": "12 stars today",
+      "stars": 51097,
+      "forks": 7605,
+      "stars_today": "20 stars today",
       "built_by": [
-        "potassiummmm",
-        "tsong-ms",
-        "younesbelkada",
-        "isHuangXin",
-        "XsquirrelC"
+        "nlohmann",
+        "dependabot",
+        "theodelrieu",
+        "falbrechtskirchinger",
+        "Teemperor"
       ]
     },
     {
       "rank": 4,
+      "name": "protocolbuffers/protobuf",
+      "url": "https://github.com/protocolbuffers/protobuf",
+      "description": "Protocol Buffers - Google's data interchange format",
+      "language": "C++",
+      "stars": 72214,
+      "forks": 16379,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "protobuf-github-bot",
+        "haberman",
+        "protobuf-team-bot",
+        "mkruskal-google",
+        "xfxyjwf"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "cloudflare/workerd",
+      "url": "https://github.com/cloudflare/workerd",
+      "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
+      "language": "C++",
+      "stars": 9513,
+      "forks": 855,
+      "stars_today": "134 stars today",
+      "built_by": [
+        "jasnell",
+        "kentonv",
+        "fhanau",
+        "anonrig",
+        "danlapid"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars": 11591,
+      "forks": 1279,
+      "stars_today": "300 stars today",
+      "built_by": [
+        "kunkundi",
+        "Altairpaca",
+        "jihtsan",
+        "NandaNg314",
+        "lamugu"
+      ]
+    },
+    {
+      "rank": 7,
       "name": "carla-simulator/carla",
       "url": "https://github.com/carla-simulator/carla",
       "description": "Open-source simulator for autonomous driving research.",
       "language": "C++",
-      "stars": 14760,
-      "forks": 4764,
+      "stars": 14765,
+      "forks": 4765,
       "stars_today": "7 stars today",
       "built_by": [
         "nsubiron",
@@ -78,156 +128,54 @@
       ]
     },
     {
-      "rank": 5,
-      "name": "intrinsic-ai/intrinsic-core",
-      "url": "https://github.com/intrinsic-ai/intrinsic-core",
-      "description": "Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.",
-      "language": "C++",
-      "stars": 827,
-      "forks": 103,
-      "stars_today": "1 star today",
-      "built_by": [
-        "intrinsic-renovate",
-        "feuerste",
-        "sgayda2",
-        "sloretz",
-        "dgoel"
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "k2-fsa/sherpa-onnx",
-      "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
-      "language": "C++",
-      "stars": 16418,
-      "forks": 1967,
-      "stars_today": "22 stars today",
-      "built_by": [
-        "csukuangfj",
-        "pkufool",
-        "Wasser1462",
-        "matiaslin",
-        "ZhaoChaoqun"
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "gabime/spdlog",
-      "url": "https://github.com/gabime/spdlog",
-      "description": "Fast C++ logging library.",
-      "language": "C++",
-      "stars": 29900,
-      "forks": 5335,
-      "stars_today": "10 stars today",
-      "built_by": [
-        "gabime",
-        "Gabi120",
-        "sylveon",
-        "DanielChabrowski",
-        "mguludag"
-      ]
-    },
-    {
       "rank": 8,
-      "name": "incoai/splash",
-      "url": "https://github.com/incoai/splash",
-      "description": "A local inference engine for Apple silicon, built around the model.",
+      "name": "MrNeRF/LichtFeld-Studio",
+      "url": "https://github.com/MrNeRF/LichtFeld-Studio",
+      "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
       "language": "C++",
-      "stars": 3176,
-      "forks": 305,
-      "stars_today": "22 stars today",
+      "stars": 4081,
+      "forks": 536,
+      "stars_today": "6 stars today",
       "built_by": [
-        "jianc99",
-        "claude",
-        "zhijian-liu",
-        "linson007",
-        "liang2kl"
+        "MrNeRF",
+        "github-actions",
+        "francescofugazzi",
+        "kmeirlaen",
+        "miriameng"
       ]
     },
     {
       "rank": 9,
-      "name": "hypery11/flipper-tesla-fsd",
-      "url": "https://github.com/hypery11/flipper-tesla-fsd",
-      "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
+      "name": "mg-chao/snow-shot",
+      "url": "https://github.com/mg-chao/snow-shot",
+      "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "language": "C++",
-      "stars": 1802,
-      "forks": 538,
-      "stars_today": "57 stars today",
+      "stars": 8196,
+      "forks": 559,
+      "stars_today": "84 stars today",
       "built_by": [
-        "hypery11",
-        "claude",
-        "vrs11",
-        "dmagyar",
-        "deftdawg"
+        "mg-chao",
+        "ayangweb",
+        "vladelaina",
+        "doumao",
+        "gaylong9"
       ]
     },
     {
       "rank": 10,
-      "name": "kvcache-ai/Mooncake",
-      "url": "https://github.com/kvcache-ai/Mooncake",
-      "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
+      "name": "duckdb/duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "description": "DuckDB is a high-performance analytical database system",
       "language": "C++",
-      "stars": 7190,
-      "forks": 1570,
-      "stars_today": "8 stars today",
+      "stars": 43731,
+      "forks": 4251,
+      "stars_today": "66 stars today",
       "built_by": [
-        "claude",
-        "stmatengss",
-        "Aionw",
-        "alogfans",
-        "staryxchen"
-      ]
-    },
-    {
-      "rank": 11,
-      "name": "google/perfetto",
-      "url": "https://github.com/google/perfetto",
-      "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
-      "language": "C++",
-      "stars": 6890,
-      "forks": 974,
-      "stars_today": "8 stars today",
-      "built_by": [
-        "LalitMaganti",
-        "primiano",
-        "chromy",
-        "fmayer",
-        "stevegolton"
-      ]
-    },
-    {
-      "rank": 12,
-      "name": "Jetsku/KytyPS5",
-      "url": "https://github.com/Jetsku/KytyPS5",
-      "description": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
-      "language": "C++",
-      "stars": 657,
-      "forks": 67,
-      "stars_today": "1 star today",
-      "built_by": [
-        "Nmzik",
-        "claude",
-        "Jetsku",
-        "shadowbeat070",
-        "fxpw"
-      ]
-    },
-    {
-      "rank": 13,
-      "name": "nlohmann/json",
-      "url": "https://github.com/nlohmann/json",
-      "description": "JSON for Modern C++",
-      "language": "C++",
-      "stars": 51088,
-      "forks": 7605,
-      "stars_today": "20 stars today",
-      "built_by": [
-        "nlohmann",
-        "dependabot",
-        "theodelrieu",
-        "falbrechtskirchinger",
-        "Teemperor"
+        "Mytherin",
+        "Tishj",
+        "pdet",
+        "hannes",
+        "carlopi"
       ]
     }
   ]

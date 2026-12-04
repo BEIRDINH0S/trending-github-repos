@@ -8,187 +8,44 @@
 ## Summary
 
 - **Date:** 2026-12-04
-- **Total Repositories:** 14
-- **Total Stars:** 243,206
-- **Total Forks:** 31,721
+- **Total Repositories:** 15
+- **Total Stars:** 370,674
+- **Total Forks:** 50,552
 - **Language:** Go
 
 ---
 
 ## Table of Contents
 
-1. [datazip-inc/olake-go](#1-datazip-incolake-go)
-2. [vxcontrol/pentagi](#2-vxcontrolpentagi)
-3. [Tencent/LoopForge](#3-tencentloopforge)
-4. [agent-substrate/substrate](#4-agent-substratesubstrate)
-5. [getarcaneapp/arcane](#5-getarcaneapparcane)
-6. [multica-ai/multica](#6-multica-aimultica)
-7. [opensandbox-group/OpenSandbox](#7-opensandbox-groupopensandbox)
-8. [nats-io/nats-server](#8-nats-ionats-server)
-9. [gastownhall/beads](#9-gastownhallbeads)
-10. [jiwoochris/artex-global](#10-jiwoochrisartex-global)
-11. [TencentCloud/CubeSandbox](#11-tencentcloudcubesandbox)
-12. [Autumn-27/ScopeSentry](#12-autumn-27scopesentry)
-13. [egoist/mygo](#13-egoistmygo)
-14. [putyy/res-downloader](#14-putyyres-downloader)
+1. [jiwoochris/artex-global](#1-jiwoochrisartex-global)
+2. [weave-os/router](#2-weave-osrouter)
+3. [Wei-Shaw/sub2api](#3-wei-shawsub2api)
+4. [Asymptote-Labs/agent-beacon](#4-asymptote-labsagent-beacon)
+5. [project-zot/zot](#5-project-zotzot)
+6. [helm/helm](#6-helmhelm)
+7. [multica-ai/multica](#7-multica-aimultica)
+8. [Tencent/WeKnora](#8-tencentweknora)
+9. [FiloSottile/age](#9-filosottileage)
+10. [kyverno/kyverno](#10-kyvernokyverno)
+11. [samber/cc-skills-golang](#11-sambercc-skills-golang)
+12. [slavakurilyak/awesome-ai-agents](#12-slavakurilyakawesome-ai-agents)
+13. [jesseduffield/lazygit](#13-jesseduffieldlazygit)
+14. [vxcontrol/pentagi](#14-vxcontrolpentagi)
+15. [goreleaser/goreleaser](#15-goreleasergoreleaser)
 
 ---
 
 ## Trending Repositories
 
-### 1. [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go)
+### 1. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
 
-![Stars](https://img.shields.io/badge/Stars-2,575-yellow) ![Forks](https://img.shields.io/badge/Forks-379-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
-
-**Stats:**
-- **Total Stars:** 2,575
-- **Forks:** 379
-- **Today:** 19 stars today
-- **Language:** Go
-
-**Built by:** [hash-data](https://github.com/hash-data), [vikaxsh](https://github.com/vikaxsh), [piyushsingariya](https://github.com/piyushsingariya), [shubham19may](https://github.com/shubham19may), [vaibhav-datazip](https://github.com/vaibhav-datazip)
-
----
-
-### 2. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
-
-![Stars](https://img.shields.io/badge/Stars-35,641-yellow) ![Forks](https://img.shields.io/badge/Forks-5,812-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-
-**Stats:**
-- **Total Stars:** 35,641
-- **Forks:** 5,812
-- **Today:** 88 stars today
-- **Language:** Go
-
-**Built by:** [sirozha](https://github.com/sirozha), [claude](https://github.com/claude), [asdek](https://github.com/asdek), [mason5052](https://github.com/mason5052), [cursoragent](https://github.com/cursoragent)
-
----
-
-### 3. [Tencent/LoopForge](https://github.com/Tencent/LoopForge)
-
-![Stars](https://img.shields.io/badge/Stars-6,255-yellow) ![Forks](https://img.shields.io/badge/Forks-880-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
-
-**Stats:**
-- **Total Stars:** 6,255
-- **Forks:** 880
-- **Today:** 118 stars today
-- **Language:** Go
-
-**Built by:** [claude](https://github.com/claude), [Robert0622](https://github.com/Robert0622), [crispinhu27](https://github.com/crispinhu27), [cursoragent](https://github.com/cursoragent)
-
----
-
-### 4. [agent-substrate/substrate](https://github.com/agent-substrate/substrate)
-
-![Stars](https://img.shields.io/badge/Stars-8,755-yellow) ![Forks](https://img.shields.io/badge/Forks-980-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Agent Substrate: the core system
-
-**Stats:**
-- **Total Stars:** 8,755
-- **Forks:** 980
-- **Today:** 41 stars today
-- **Language:** Go
-
-**Built by:** [BenTheElder](https://github.com/BenTheElder), [HavenXia](https://github.com/HavenXia), [juli4n](https://github.com/juli4n), [thockin](https://github.com/thockin), [zoez7](https://github.com/zoez7)
-
----
-
-### 5. [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)
-
-![Stars](https://img.shields.io/badge/Stars-10,816-yellow) ![Forks](https://img.shields.io/badge/Forks-565-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Modern Docker Management, Designed for Everyone
-
-**Stats:**
-- **Total Stars:** 10,816
-- **Forks:** 565
-- **Today:** 27 stars today
-- **Language:** Go
-
-**Built by:** [kmendell](https://github.com/kmendell), [dependabot](https://github.com/dependabot), [getarcaneappbot](https://github.com/getarcaneappbot), [cabaucom376](https://github.com/cabaucom376), [GiulioSavini](https://github.com/GiulioSavini)
-
----
-
-### 6. [multica-ai/multica](https://github.com/multica-ai/multica)
-
-![Stars](https://img.shields.io/badge/Stars-59,017-yellow) ![Forks](https://img.shields.io/badge/Forks-7,775-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
-
-**Stats:**
-- **Total Stars:** 59,017
-- **Forks:** 7,775
-- **Today:** 164 stars today
-- **Language:** Go
-
-**Built by:** [multica-agent](https://github.com/multica-agent), [Bohan-J](https://github.com/Bohan-J), [claude](https://github.com/claude), [forrestchang](https://github.com/forrestchang), [NevilleQingNY](https://github.com/NevilleQingNY)
-
----
-
-### 7. [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
-
-![Stars](https://img.shields.io/badge/Stars-18,139-yellow) ![Forks](https://img.shields.io/badge/Forks-1,774-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Secure, Fast, and Extensible Sandbox runtime for AI agents.
-
-**Stats:**
-- **Total Stars:** 18,139
-- **Forks:** 1,774
-- **Today:** 22 stars today
-- **Language:** Go
-
-**Built by:** [Pangjiping](https://github.com/Pangjiping), [ninan-nn](https://github.com/ninan-nn), [hittyt](https://github.com/hittyt), [hpliStartAgain](https://github.com/hpliStartAgain), [claude](https://github.com/claude)
-
----
-
-### 8. [nats-io/nats-server](https://github.com/nats-io/nats-server)
-
-![Stars](https://img.shields.io/badge/Stars-21,308-yellow) ![Forks](https://img.shields.io/badge/Forks-2,082-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** High-Performance server for NATS.io, the cloud and edge native messaging system.
-
-**Stats:**
-- **Total Stars:** 21,308
-- **Forks:** 2,082
-- **Today:** 26 stars today
-- **Language:** Go
-
-**Built by:** [derekcollison](https://github.com/derekcollison), [neilalexander](https://github.com/neilalexander), [kozlovic](https://github.com/kozlovic), [MauriceVanVeen](https://github.com/MauriceVanVeen), [matthiashanel](https://github.com/matthiashanel)
-
----
-
-### 9. [gastownhall/beads](https://github.com/gastownhall/beads)
-
-![Stars](https://img.shields.io/badge/Stars-29,361-yellow) ![Forks](https://img.shields.io/badge/Forks-1,977-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
-
-**Description:** Beads - A memory upgrade for your coding agent
-
-**Stats:**
-- **Total Stars:** 29,361
-- **Forks:** 1,977
-- **Today:** 36 stars today
-- **Language:** Go
-
-**Built by:** [steveyegge](https://github.com/steveyegge), [claude](https://github.com/claude), [julianknutsen](https://github.com/julianknutsen), [maphew](https://github.com/maphew), [coffeegoddd](https://github.com/coffeegoddd)
-
----
-
-### 10. [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
-
-![Stars](https://img.shields.io/badge/Stars-5,805-yellow) ![Forks](https://img.shields.io/badge/Forks-4,319-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+![Stars](https://img.shields.io/badge/Stars-5,922-yellow) ![Forks](https://img.shields.io/badge/Forks-4,353-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
 
 **Description:** Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 
 **Stats:**
-- **Total Stars:** 5,805
-- **Forks:** 4,319
+- **Total Stars:** 5,922
+- **Forks:** 4,353
 - **Today:** 135 stars today
 - **Language:** Go
 
@@ -196,67 +53,227 @@
 
 ---
 
-### 11. [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)
+### 2. [weave-os/router](https://github.com/weave-os/router)
 
-![Stars](https://img.shields.io/badge/Stars-13,546-yellow) ![Forks](https://img.shields.io/badge/Forks-1,258-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+![Stars](https://img.shields.io/badge/Stars-5,697-yellow) ![Forks](https://img.shields.io/badge/Forks-197-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
 
-**Description:** Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
+**Description:** Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 
 **Stats:**
-- **Total Stars:** 13,546
-- **Forks:** 1,258
+- **Total Stars:** 5,697
+- **Forks:** 197
 - **Today:** 15 stars today
 - **Language:** Go
 
-**Built by:** [fslongjin](https://github.com/fslongjin), [lkml-likexu](https://github.com/lkml-likexu), [chenhengqi](https://github.com/chenhengqi), [cursoragent](https://github.com/cursoragent), [ls-ggg](https://github.com/ls-ggg)
+**Built by:** [steventohme](https://github.com/steventohme), [devin-ai-integration](https://github.com/devin-ai-integration), [aminsamir45](https://github.com/aminsamir45), [claude](https://github.com/claude), [weave-router](https://github.com/weave-router)
 
 ---
 
-### 12. [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry)
+### 3. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
 
-![Stars](https://img.shields.io/badge/Stars-2,792-yellow) ![Forks](https://img.shields.io/badge/Forks-768-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+![Stars](https://img.shields.io/badge/Stars-47,005-yellow) ![Forks](https://img.shields.io/badge/Forks-10,243-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
 
-**Description:** ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes
+**Description:** Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 
 **Stats:**
-- **Total Stars:** 2,792
-- **Forks:** 768
+- **Total Stars:** 47,005
+- **Forks:** 10,243
+- **Today:** 43 stars today
+- **Language:** Go
+
+**Built by:** [Wei-Shaw](https://github.com/Wei-Shaw), [IanShaw027](https://github.com/IanShaw027), [touwaeriol](https://github.com/touwaeriol), [claude](https://github.com/claude), [wucm667](https://github.com/wucm667)
+
+---
+
+### 4. [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
+
+![Stars](https://img.shields.io/badge/Stars-3,953-yellow) ![Forks](https://img.shields.io/badge/Forks-348-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
+
+**Stats:**
+- **Total Stars:** 3,953
+- **Forks:** 348
+- **Today:** 107 stars today
+- **Language:** Go
+
+**Built by:** [claude](https://github.com/claude), [jqdsouza](https://github.com/jqdsouza), [shukieshah](https://github.com/shukieshah), [kyle-elliott-asymptote](https://github.com/kyle-elliott-asymptote), [cursoragent](https://github.com/cursoragent)
+
+---
+
+### 5. [project-zot/zot](https://github.com/project-zot/zot)
+
+![Stars](https://img.shields.io/badge/Stars-3,120-yellow) ![Forks](https://img.shields.io/badge/Forks-321-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)
+
+**Stats:**
+- **Total Stars:** 3,120
+- **Forks:** 321
+- **Today:** 6 stars today
+- **Language:** Go
+
+**Built by:** [rchincha](https://github.com/rchincha), [andaaron](https://github.com/andaaron), [eusebiu-constantin-petu-dbk](https://github.com/eusebiu-constantin-petu-dbk), [laurentiuNiculae](https://github.com/laurentiuNiculae), [shimish2](https://github.com/shimish2)
+
+---
+
+### 6. [helm/helm](https://github.com/helm/helm)
+
+![Stars](https://img.shields.io/badge/Stars-30,579-yellow) ![Forks](https://img.shields.io/badge/Forks-7,951-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** The Kubernetes Package Manager
+
+**Stats:**
+- **Total Stars:** 30,579
+- **Forks:** 7,951
 - **Today:** 12 stars today
 - **Language:** Go
 
-**Built by:** [Autumn-27](https://github.com/Autumn-27), [cursoragent](https://github.com/cursoragent), [yjy123123](https://github.com/yjy123123), [NomadicZzz](https://github.com/NomadicZzz), [rockmelodies](https://github.com/rockmelodies)
+**Built by:** [technosophos](https://github.com/technosophos), [adamreese](https://github.com/adamreese), [mattfarina](https://github.com/mattfarina), [dependabot](https://github.com/dependabot), [gjenkins8](https://github.com/gjenkins8)
 
 ---
 
-### 13. [egoist/mygo](https://github.com/egoist/mygo)
+### 7. [multica-ai/multica](https://github.com/multica-ai/multica)
 
-![Stars](https://img.shields.io/badge/Stars-7,476-yellow) ![Forks](https://img.shields.io/badge/Forks-492-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+![Stars](https://img.shields.io/badge/Stars-59,160-yellow) ![Forks](https://img.shields.io/badge/Forks-7,793-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
 
-**Description:** Develop desktop apps with native UI or web frontend in Go
+**Description:** Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
 
 **Stats:**
-- **Total Stars:** 7,476
-- **Forks:** 492
-- **Today:** 65 stars today
+- **Total Stars:** 59,160
+- **Forks:** 7,793
+- **Today:** 164 stars today
 - **Language:** Go
 
-**Built by:** [claude](https://github.com/claude), [egoist](https://github.com/egoist), [github-actions](https://github.com/github-actions), [pseudoyu](https://github.com/pseudoyu), [joei4cm](https://github.com/joei4cm)
+**Built by:** [multica-agent](https://github.com/multica-agent), [Bohan-J](https://github.com/Bohan-J), [claude](https://github.com/claude), [forrestchang](https://github.com/forrestchang), [NevilleQingNY](https://github.com/NevilleQingNY)
 
 ---
 
-### 14. [putyy/res-downloader](https://github.com/putyy/res-downloader)
+### 8. [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 
-![Stars](https://img.shields.io/badge/Stars-21,720-yellow) ![Forks](https://img.shields.io/badge/Forks-2,660-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+![Stars](https://img.shields.io/badge/Stars-38,847-yellow) ![Forks](https://img.shields.io/badge/Forks-5,500-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
 
-**Description:** 视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!
+**Description:** Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 
 **Stats:**
-- **Total Stars:** 21,720
-- **Forks:** 2,660
-- **Today:** 17 stars today
+- **Total Stars:** 38,847
+- **Forks:** 5,500
+- **Today:** 99 stars today
 - **Language:** Go
 
-**Built by:** [putyy](https://github.com/putyy), [taotieren](https://github.com/taotieren), [claviering](https://github.com/claviering), [qiuzhiqian](https://github.com/qiuzhiqian)
+**Built by:** [lyingbug](https://github.com/lyingbug), [claude](https://github.com/claude), [voidkey](https://github.com/voidkey), [begoniezhao](https://github.com/begoniezhao), [Winoren](https://github.com/Winoren)
+
+---
+
+### 9. [FiloSottile/age](https://github.com/FiloSottile/age)
+
+![Stars](https://img.shields.io/badge/Stars-24,699-yellow) ![Forks](https://img.shields.io/badge/Forks-703-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
+
+**Stats:**
+- **Total Stars:** 24,699
+- **Forks:** 703
+- **Today:** 50 stars today
+- **Language:** Go
+
+**Built by:** [FiloSottile](https://github.com/FiloSottile), [codesoap](https://github.com/codesoap), [0x2b3bfa0](https://github.com/0x2b3bfa0), [noncombatant](https://github.com/noncombatant), [interrato](https://github.com/interrato)
+
+---
+
+### 10. [kyverno/kyverno](https://github.com/kyverno/kyverno)
+
+![Stars](https://img.shields.io/badge/Stars-8,411-yellow) ![Forks](https://img.shields.io/badge/Forks-1,787-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** Unified Policy as Code
+
+**Stats:**
+- **Total Stars:** 8,411
+- **Forks:** 1,787
+- **Today:** 5 stars today
+- **Language:** Go
+
+**Built by:** [realshuting](https://github.com/realshuting), [eddycharly](https://github.com/eddycharly), [dependabot](https://github.com/dependabot), [JimBugwadia](https://github.com/JimBugwadia), [MariamFahmy98](https://github.com/MariamFahmy98)
+
+---
+
+### 11. [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang)
+
+![Stars](https://img.shields.io/badge/Stars-4,064-yellow) ![Forks](https://img.shields.io/badge/Forks-276-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** 🧑‍🎨 A collection of Golang agentic skills that works
+
+**Stats:**
+- **Total Stars:** 4,064
+- **Forks:** 276
+- **Today:** 18 stars today
+- **Language:** Go
+
+**Built by:** [samber](https://github.com/samber), [screenfluent](https://github.com/screenfluent), [dependabot](https://github.com/dependabot), [headless-samber](https://github.com/headless-samber), [Copilot](https://github.com/Copilot)
+
+---
+
+### 12. [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents)
+
+![Stars](https://img.shields.io/badge/Stars-3,055-yellow) ![Forks](https://img.shields.io/badge/Forks-798-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** Awesome list of 300+ agentic AI resources
+
+**Stats:**
+- **Total Stars:** 3,055
+- **Forks:** 798
+- **Today:** 19 stars today
+- **Language:** Go
+
+**Built by:** [slavakurilyak](https://github.com/slavakurilyak), [claude](https://github.com/claude), [mintuhouse](https://github.com/mintuhouse), [garroshub](https://github.com/garroshub), [oll4com](https://github.com/oll4com)
+
+---
+
+### 13. [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)
+
+![Stars](https://img.shields.io/badge/Stars-84,301-yellow) ![Forks](https://img.shields.io/badge/Forks-3,246-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** simple terminal UI for git commands
+
+**Stats:**
+- **Total Stars:** 84,301
+- **Forks:** 3,246
+- **Today:** 32 stars today
+- **Language:** Go
+
+**Built by:** [stefanhaller](https://github.com/stefanhaller), [jesseduffield](https://github.com/jesseduffield), [claude](https://github.com/claude), [mjarkk](https://github.com/mjarkk), [dawidd6](https://github.com/dawidd6)
+
+---
+
+### 14. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+
+![Stars](https://img.shields.io/badge/Stars-35,679-yellow) ![Forks](https://img.shields.io/badge/Forks-5,818-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** Fully autonomous AI Agents system capable of performing complex penetration testing tasks
+
+**Stats:**
+- **Total Stars:** 35,679
+- **Forks:** 5,818
+- **Today:** 88 stars today
+- **Language:** Go
+
+**Built by:** [sirozha](https://github.com/sirozha), [claude](https://github.com/claude), [asdek](https://github.com/asdek), [mason5052](https://github.com/mason5052), [cursoragent](https://github.com/cursoragent)
+
+---
+
+### 15. [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser)
+
+![Stars](https://img.shields.io/badge/Stars-16,182-yellow) ![Forks](https://img.shields.io/badge/Forks-1,218-blue) ![Language](https://img.shields.io/badge/Language-Go-green)
+
+**Description:** Release engineering, simplified
+
+**Stats:**
+- **Total Stars:** 16,182
+- **Forks:** 1,218
+- **Today:** 8 stars today
+- **Language:** Go
+
+**Built by:** [caarlos0](https://github.com/caarlos0), [dependabot](https://github.com/dependabot), [actions-user](https://github.com/actions-user), [Copilot](https://github.com/Copilot), [kodiakhq](https://github.com/kodiakhq)
 
 ---
 
