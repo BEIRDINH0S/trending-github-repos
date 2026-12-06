@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "date": "2026-12-06",
+    "language": "c",
+    "total_repositories": 16,
+    "total_stars": 281260,
+    "total_forks": 58557,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "language": "C",
+      "stars": 54982,
+      "forks": 6628,
+      "stars_today": "246 stars today",
+      "built_by": [
+        "JustVugg",
+        "claude",
+        "ZacharyZcR",
+        "rudycelekli",
+        "monotophic"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "open-quantum-safe/liboqs",
+      "url": "https://github.com/open-quantum-safe/liboqs",
+      "description": "C library for prototyping and experimenting with quantum-resistant cryptography",
+      "language": "C",
+      "stars": 3197,
+      "forks": 828,
+      "stars_today": "9 stars today",
+      "built_by": [
+        "dstebila",
+        "christianpaquin",
+        "baentsch",
+        "SWilson4",
+        "bhess"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "OISF/suricata",
+      "url": "https://github.com/OISF/suricata",
+      "description": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community.",
+      "language": "C",
+      "stars": 6989,
+      "forks": 1812,
+      "stars_today": "9 stars today",
+      "built_by": [
+        "victorjulien",
+        "jasonish",
+        "catenacyber",
+        "regit",
+        "jlucovsky"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 1741,
+      "forks": 156,
+      "stars_today": "25 stars today",
+      "built_by": [
+        "Gamer92000",
+        "claude",
+        "Nt-f",
+        "borky",
+        "MDJGyurgeiz"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "tursodatabase/libsql",
+      "url": "https://github.com/tursodatabase/libsql",
+      "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
+      "language": "C",
+      "stars": 17488,
+      "forks": 576,
+      "stars_today": "13 stars today",
+      "built_by": [
+        "MarinPostma",
+        "penberg",
+        "LucioFranco",
+        "sivukhin",
+        "bors"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "ROCm/hrx-system",
+      "url": "https://github.com/ROCm/hrx-system",
+      "description": "HRX: Hip Runtime Extended, and Loom",
+      "language": "C",
+      "stars": 190,
+      "forks": 47,
+      "stars_today": "7 stars today",
+      "built_by": [
+        "benvanik",
+        "AWoloszyn",
+        "stellaraccident",
+        "claude",
+        "zjgarvey"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "meta/zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
+      "language": "C",
+      "stars": 28487,
+      "forks": 2737,
+      "stars_today": "16 stars today",
+      "built_by": [
+        "Cyan4973",
+        "terrelln",
+        "inikep",
+        "felixhandte",
+        "stellamplau"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "FRRouting/frr",
+      "url": "https://github.com/FRRouting/frr",
+      "description": "The FRRouting Protocol Suite",
+      "language": "C",
+      "stars": 4409,
+      "forks": 1706,
+      "stars_today": "2 stars today",
+      "built_by": [
+        "donaldsharp",
+        "ton31337",
+        "eqvinox",
+        "riw777",
+        "qlyoung"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "betaflight/betaflight",
+      "url": "https://github.com/betaflight/betaflight",
+      "description": "Open Source Flight Controller Firmware",
+      "language": "C",
+      "stars": 11866,
+      "forks": 4209,
+      "stars_today": "2 stars today",
+      "built_by": [
+        "mikeller",
+        "hydra",
+        "blckmn",
+        "martinbudden",
+        "borisbstyle"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "git/git",
+      "url": "https://github.com/git/git",
+      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+      "language": "C",
+      "stars": 64647,
+      "forks": 28732,
+      "stars_today": "22 stars today",
+      "built_by": [
+        "gitster",
+        "peff",
+        "dscho",
+        "pks-t",
+        "avar"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "duixcom/Duix-Avatar",
+      "url": "https://github.com/duixcom/Duix-Avatar",
+      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+      "language": "C",
+      "stars": 16564,
+      "forks": 2830,
+      "stars_today": "6 stars today",
+      "built_by": [
+        "whl88",
+        "suifeng9203",
+        "haol666",
+        "flyingflyfly",
+        "Samge0"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "memtest86plus/memtest86plus",
+      "url": "https://github.com/memtest86plus/memtest86plus",
+      "description": "Official repo for Memtest86+",
+      "language": "C",
+      "stars": 1930,
+      "forks": 153,
+      "stars_today": "8 stars today",
+      "built_by": [
+        "x86fr",
+        "martinwhitaker",
+        "debrouxl",
+        "kilaterlee",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Mbed-TLS/mbedtls",
+      "url": "https://github.com/Mbed-TLS/mbedtls",
+      "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
+      "language": "C",
+      "stars": 7105,
+      "forks": 3046,
+      "stars_today": "0 stars today",
+      "built_by": [
+        "gilles-peskine-arm",
+        "mpg",
+        "ronald-cron-arm",
+        "valeriosetti",
+        "daverodgman"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "bol-van/zapret2",
+      "url": "https://github.com/bol-van/zapret2",
+      "description": "anti-dpi software",
+      "language": "C",
+      "stars": 6614,
+      "forks": 314,
+      "stars_today": "37 stars today",
+      "built_by": [
+        "bol-van",
+        "Pavel4e5",
+        "sasha-spb-ru",
+        "goodrussian666",
+        "maxsupermanhd"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "meshcore-dev/MeshCore",
+      "url": "https://github.com/meshcore-dev/MeshCore",
+      "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
+      "language": "C",
+      "stars": 4220,
+      "forks": 1712,
+      "stars_today": "10 stars today",
+      "built_by": [
+        "ripplebiz",
+        "liamcottle",
+        "fdlamotte",
+        "oltaco",
+        "recrof"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "tmux/tmux",
+      "url": "https://github.com/tmux/tmux",
+      "description": "tmux source code",
+      "language": "C",
+      "stars": 50831,
+      "forks": 3071,
+      "stars_today": "27 stars today",
+      "built_by": [
+        "nicm",
+        "ThomasAdam",
+        "tcunha",
+        "actions-user",
+        "mgrant0"
+      ]
+    }
+  ]
+}
