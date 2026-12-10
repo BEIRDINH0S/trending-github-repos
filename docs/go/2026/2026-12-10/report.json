@@ -1,0 +1,402 @@
+{
+  "metadata": {
+    "date": "2026-12-10",
+    "language": "go",
+    "total_repositories": 23,
+    "total_stars": 638879,
+    "total_forks": 119025,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "stars": 29636,
+      "forks": 4268,
+      "stars_today": "182 stars today",
+      "built_by": [
+        "renovate",
+        "renovate-sh-app",
+        "JStickler",
+        "chaudum",
+        "cyriltovena"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 5813,
+      "forks": 255,
+      "stars_today": "60 stars today",
+      "built_by": [
+        "steventohme",
+        "devin-ai-integration",
+        "aminsamir45",
+        "claude",
+        "weave-router"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "bex-co/bex",
+      "url": "https://github.com/bex-co/bex",
+      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+      "language": "Go",
+      "stars": 1930,
+      "forks": 177,
+      "stars_today": "90 stars today",
+      "built_by": [
+        "puncsky",
+        "github-actions",
+        "doranoda",
+        "bex-co"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+      "language": "Go",
+      "stars": 15202,
+      "forks": 846,
+      "stars_today": "58 stars today",
+      "built_by": [
+        "rakyll",
+        "joycel-github",
+        "wjjclaud",
+        "anj-s",
+        "yongruilin"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "stars": 30150,
+      "forks": 5511,
+      "stars_today": "200 stars today",
+      "built_by": [
+        "ywk253100",
+        "reasonerjt",
+        "wy65701436",
+        "steven-zou",
+        "wknet123"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "stars": 26431,
+      "forks": 3281,
+      "stars_today": "143 stars today",
+      "built_by": [
+        "ibuildthecloud",
+        "kinarashah",
+        "dramich",
+        "jakefhyde",
+        "jiaqiluo"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "grafana/alloy",
+      "url": "https://github.com/grafana/alloy",
+      "description": "OpenTelemetry Collector distribution with programmable pipelines",
+      "language": "Go",
+      "stars": 3743,
+      "forks": 801,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "rfratto",
+        "clayton-cornell",
+        "kalleep",
+        "ptodev",
+        "thampiotr"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "trufflesecurity/trufflehog",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "description": "Find, verify, and analyze leaked credentials",
+      "language": "Go",
+      "stars": 29984,
+      "forks": 2856,
+      "stars_today": "32 stars today",
+      "built_by": [
+        "renovate",
+        "lonmarsDev",
+        "roxanne-tampus",
+        "ahrav",
+        "dustin-decker"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "egoist/mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "language": "Go",
+      "stars": 8096,
+      "forks": 558,
+      "stars_today": "125 stars today",
+      "built_by": [
+        "claude",
+        "egoist",
+        "pseudoyu",
+        "github-actions",
+        "joei4cm"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "golangci/golangci-lint",
+      "url": "https://github.com/golangci/golangci-lint",
+      "description": "Fast linters runner for Go",
+      "language": "Go",
+      "stars": 19588,
+      "forks": 1650,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "ldez",
+        "dependabot",
+        "github-actions",
+        "alexandear",
+        "golangci-releaser"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "stars": 68497,
+      "forks": 11153,
+      "stars_today": "153 stars today",
+      "built_by": [
+        "fabxc",
+        "juliusv",
+        "beorn7",
+        "bboreham",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "superplanehq/superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "description": "Open source workflow engine for building and running your software factory.",
+      "language": "Go",
+      "stars": 10378,
+      "forks": 742,
+      "stars_today": "35 stars today",
+      "built_by": [
+        "forestileao",
+        "shiroyasha",
+        "superplaneagent",
+        "cursoragent",
+        "lucaspin"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "language": "Go",
+      "stars": 10018,
+      "forks": 1480,
+      "stars_today": "65 stars today",
+      "built_by": [
+        "CarterPerez-dev",
+        "dependabot",
+        "deniskhud",
+        "qodo-code-review"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "stars": 59991,
+      "forks": 7877,
+      "stars_today": "188 stars today",
+      "built_by": [
+        "multica-agent",
+        "Bohan-J",
+        "claude",
+        "forrestchang",
+        "NevilleQingNY"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "stars": 8779,
+      "forks": 867,
+      "stars_today": "150 stars today",
+      "built_by": [
+        "stefanprodan",
+        "hiddeco",
+        "matheuscscp",
+        "fluxcdbot",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "language": "Go",
+      "stars": 31680,
+      "forks": 1917,
+      "stars_today": "38 stars today",
+      "built_by": [
+        "mlsmaycon",
+        "pascal-fischer",
+        "lixmal",
+        "braginini",
+        "pappz"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "stars": 38575,
+      "forks": 8479,
+      "stars_today": "9 stars today",
+      "built_by": [
+        "istio-testing",
+        "howardjohn",
+        "hzxuzhonghu",
+        "ramaraochavali",
+        "kyessenov"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
+      "language": "Go",
+      "stars": 128936,
+      "forks": 45083,
+      "stars_today": "24 stars today",
+      "built_by": [
+        "k8s-ci-robot",
+        "liggitt",
+        "thockin",
+        "wojtek-t",
+        "brendandburns"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "zitadel/zitadel",
+      "url": "https://github.com/zitadel/zitadel",
+      "description": "ZITADEL - Identity infrastructure, simplified for you.",
+      "language": "Go",
+      "stars": 15760,
+      "forks": 1486,
+      "stars_today": "11 stars today",
+      "built_by": [
+        "livio-a",
+        "peintnermax",
+        "adlerhurst",
+        "hifabienne",
+        "fforootd"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": 30822,
+      "forks": 7999,
+      "stars_today": "151 stars today",
+      "built_by": [
+        "technosophos",
+        "adamreese",
+        "mattfarina",
+        "dependabot",
+        "gjenkins8"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "stars": 52706,
+      "forks": 10661,
+      "stars_today": "9 stars today",
+      "built_by": [
+        "gyuho",
+        "ahrtr",
+        "xiang90",
+        "serathius",
+        "yichengq"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 8414,
+      "forks": 556,
+      "stars_today": "6 stars today",
+      "built_by": [
+        "dependabot",
+        "abelanger5",
+        "mrkaye97",
+        "grutt",
+        "mnafees"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "grafana/mcp-grafana",
+      "url": "https://github.com/grafana/mcp-grafana",
+      "description": "MCP server for Grafana",
+      "language": "Go",
+      "stars": 3750,
+      "forks": 522,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "sd2k",
+        "claude",
+        "renovate-sh-app",
+        "dependabot",
+        "ioanarm"
+      ]
+    }
+  ]
+}
