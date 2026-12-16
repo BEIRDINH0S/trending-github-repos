@@ -1,0 +1,387 @@
+{
+  "metadata": {
+    "date": "2026-12-16",
+    "language": "go",
+    "total_repositories": 22,
+    "total_stars": 653290,
+    "total_forks": 110874,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40293,
+      "forks": 1049,
+      "stars_today": "48 stars today",
+      "built_by": [
+        "knqyf263",
+        "DmitriyLewen",
+        "dependabot",
+        "nikpivkin",
+        "simar7"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40453,
+      "forks": 2286,
+      "stars_today": "27 stars today",
+      "built_by": [
+        "ReneWerner87",
+        "Fenny",
+        "gaby",
+        "claude",
+        "github-actions"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "stars": 78567,
+      "forks": 15096,
+      "stars_today": "19 stars today",
+      "built_by": [
+        "torkelo",
+        "bergquist",
+        "ryantxu",
+        "renovate",
+        "ashharrison90"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "stars": 32675,
+      "forks": 4191,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "tbg",
+        "yuzefovich",
+        "knz",
+        "nvb",
+        "RaduBerinde"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "language": "Go",
+      "stars": 72389,
+      "forks": 19285,
+      "stars_today": "8 stars today",
+      "built_by": [
+        "thaJeztah",
+        "vvoland",
+        "cpuguy83",
+        "crosbymichael",
+        "vdemeester"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 43437,
+      "forks": 15629,
+      "stars_today": "1,303 stars today",
+      "built_by": [
+        "BaaRai",
+        "Autumn-27",
+        "claude",
+        "Coff0xc",
+        "sisantaChhatoi"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "sirupsen/logrus",
+      "url": "https://github.com/sirupsen/logrus",
+      "description": "Structured, pluggable logging for Go.",
+      "language": "Go",
+      "stars": 25774,
+      "forks": 2389,
+      "stars_today": "0 stars today",
+      "built_by": [
+        "sirupsen",
+        "thaJeztah",
+        "dgsb",
+        "dmathieu",
+        "aybabtme"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "docker/compose",
+      "url": "https://github.com/docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "stars": 39270,
+      "forks": 6011,
+      "stars_today": "29 stars today",
+      "built_by": [
+        "ndeloof",
+        "glours",
+        "gtardif",
+        "dependabot",
+        "rumpl"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "HelixDB/helix-foundry",
+      "url": "https://github.com/HelixDB/helix-foundry",
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "language": "Go",
+      "stars": 2689,
+      "forks": 363,
+      "stars_today": "80 stars today",
+      "built_by": [
+        "xav-db",
+        "yashagw-helixdb",
+        "claude",
+        "rudycelekli",
+        "matthewsanetra"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "stars": 1965,
+      "forks": 482,
+      "stars_today": "40 stars today",
+      "built_by": [
+        "misakano7545",
+        "linguo2625469",
+        "TYCT-tyct",
+        "github-actions",
+        "SunshineR04"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "sundowndev/phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "stars": 18932,
+      "forks": 6554,
+      "stars_today": "39 stars today",
+      "built_by": [
+        "sundowndev",
+        "renovate-bot",
+        "dependabot",
+        "RomainMaillot",
+        "d4rkc0nd0r"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "yreidev/workbuddy2api-panel",
+      "url": "https://github.com/yreidev/workbuddy2api-panel",
+      "description": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
+      "language": "Go",
+      "stars": 318,
+      "forks": 73,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "yreidev",
+        "linguo2625469",
+        "vu1Art1st",
+        "citrus-dot",
+        "oooohhoo"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "kyverno/kyverno",
+      "url": "https://github.com/kyverno/kyverno",
+      "description": "Unified Policy as Code",
+      "language": "Go",
+      "stars": 8450,
+      "forks": 1826,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "realshuting",
+        "dependabot",
+        "eddycharly",
+        "JimBugwadia",
+        "MariamFahmy98"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "go-gorm/gorm",
+      "url": "https://github.com/go-gorm/gorm",
+      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "language": "Go",
+      "stars": 40029,
+      "forks": 4260,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "jinzhu",
+        "emirb",
+        "a631807682",
+        "dependabot",
+        "daheige"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "open-telemetry/opentelemetry-collector-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+      "description": "Contrib repository for the OpenTelemetry Collector",
+      "language": "Go",
+      "stars": 5104,
+      "forks": 4233,
+      "stars_today": "1 star today",
+      "built_by": [
+        "renovate",
+        "bogdandrutu",
+        "songy23",
+        "opentelemetrybot",
+        "atoulme"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "language": "Go",
+      "stars": 31849,
+      "forks": 2481,
+      "stars_today": "31 stars today",
+      "built_by": [
+        "zricethezav",
+        "rgmz",
+        "w0rmr1d3r",
+        "bryanbeverly",
+        "petegallagher"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "argoproj/argo-rollouts",
+      "url": "https://github.com/argoproj/argo-rollouts",
+      "description": "Progressive Delivery for Kubernetes",
+      "language": "Go",
+      "stars": 3653,
+      "forks": 1292,
+      "stars_today": "1 star today",
+      "built_by": [
+        "zachaller",
+        "dependabot",
+        "jessesuen",
+        "dthomson25",
+        "kostis-codefresh"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "rclone/rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "stars": 61725,
+      "forks": 5867,
+      "stars_today": "29 stars today",
+      "built_by": [
+        "ncw",
+        "albertony",
+        "nielash",
+        "ivandeex",
+        "B4dM4n"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 49380,
+      "forks": 4637,
+      "stars_today": "404 stars today",
+      "built_by": [
+        "yetone",
+        "qq01-hub",
+        "ggbdpq",
+        "yinwu01",
+        "claude"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "open-telemetry/opentelemetry-collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "description": "OpenTelemetry Collector",
+      "language": "Go",
+      "stars": 7879,
+      "forks": 2421,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "bogdandrutu",
+        "codeboten",
+        "renovate",
+        "mx-psi",
+        "dmitryax"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "language": "Go",
+      "stars": 47590,
+      "forks": 10367,
+      "stars_today": "79 stars today",
+      "built_by": [
+        "Wei-Shaw",
+        "IanShaw027",
+        "touwaeriol",
+        "claude",
+        "wucm667"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "grafana/gcx",
+      "url": "https://github.com/grafana/gcx",
+      "description": "A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.",
+      "language": "Go",
+      "stars": 869,
+      "forks": 82,
+      "stars_today": "1 star today",
+      "built_by": [
+        "claude",
+        "radiohead",
+        "wardbekker",
+        "dafydd-t",
+        "K-Phoen"
+      ]
+    }
+  ]
+}
