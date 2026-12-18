@@ -1,0 +1,352 @@
+{
+  "metadata": {
+    "date": "2026-12-18",
+    "language": "go",
+    "total_repositories": 20,
+    "total_stars": 465387,
+    "total_forks": 54740,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 41013,
+      "forks": 2251,
+      "stars_today": "385 stars today",
+      "built_by": [
+        "ReneWerner87",
+        "Fenny",
+        "gaby",
+        "claude",
+        "github-actions"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40870,
+      "forks": 1083,
+      "stars_today": "369 stars today",
+      "built_by": [
+        "knqyf263",
+        "DmitriyLewen",
+        "dependabot",
+        "nikpivkin",
+        "simar7"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "komari-monitor/komari",
+      "url": "https://github.com/komari-monitor/komari",
+      "description": "A simple server monitor tool.",
+      "language": "Go",
+      "stars": 7719,
+      "forks": 860,
+      "stars_today": "32 stars today",
+      "built_by": [
+        "Akizon77",
+        "github-actions",
+        "airium",
+        "mogumc",
+        "guocn"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "skyhook-io/radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+      "language": "Go",
+      "stars": 4482,
+      "forks": 299,
+      "stars_today": "17 stars today",
+      "built_by": [
+        "nadaverell",
+        "hisco",
+        "claude",
+        "arlenvasconcelos",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "stars": 36448,
+      "forks": 6020,
+      "stars_today": "96 stars today",
+      "built_by": [
+        "sirozha",
+        "claude",
+        "asdek",
+        "mason5052",
+        "cursoragent"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "seaweedfs/seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+      "language": "Go",
+      "stars": 36649,
+      "forks": 3179,
+      "stars_today": "18 stars today",
+      "built_by": [
+        "chrislusf",
+        "claude",
+        "dependabot",
+        "pingqiu",
+        "kmlebedev"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "stars": 66008,
+      "forks": 6381,
+      "stars_today": "19 stars today",
+      "built_by": [
+        "ldez",
+        "emilevauge",
+        "rtribotte",
+        "kevinpollet",
+        "mmatur"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 49962,
+      "forks": 4707,
+      "stars_today": "400 stars today",
+      "built_by": [
+        "yetone",
+        "qq01-hub",
+        "ggbdpq",
+        "yinwu01",
+        "claude"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "temporalio/temporal",
+      "url": "https://github.com/temporalio/temporal",
+      "description": "Temporal service",
+      "language": "Go",
+      "stars": 25145,
+      "forks": 2226,
+      "stars_today": "24 stars today",
+      "built_by": [
+        "wxing1292",
+        "yycptt",
+        "stephanos",
+        "dnr",
+        "yux0"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "go-acme/lego",
+      "url": "https://github.com/go-acme/lego",
+      "description": "Let's Encrypt/ACME client and library written in Go",
+      "language": "Go",
+      "stars": 10110,
+      "forks": 1205,
+      "stars_today": "9 stars today",
+      "built_by": [
+        "ldez",
+        "xenolf",
+        "github-actions",
+        "mholt",
+        "dmke"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "dsx-ai-factory/run-ai",
+      "url": "https://github.com/dsx-ai-factory/run-ai",
+      "description": "Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.",
+      "language": "Go",
+      "stars": 821,
+      "forks": 169,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "devops-runai",
+        "renovate-bot",
+        "runai-infra-team",
+        "claude",
+        "SherinDaher-Runai"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "golangci/golangci-lint",
+      "url": "https://github.com/golangci/golangci-lint",
+      "description": "Fast linters runner for Go",
+      "language": "Go",
+      "stars": 19604,
+      "forks": 1653,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "ldez",
+        "dependabot",
+        "github-actions",
+        "alexandear",
+        "golangci-releaser"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "zeromicro/go-zero",
+      "url": "https://github.com/zeromicro/go-zero",
+      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
+      "language": "Go",
+      "stars": 33479,
+      "forks": 4337,
+      "stars_today": "4 stars today",
+      "built_by": [
+        "kevwan",
+        "dependabot",
+        "kesonan",
+        "kingxt",
+        "chenquan"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
+      "language": "Go",
+      "stars": 17166,
+      "forks": 3778,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "alexec",
+        "terrytangyuan",
+        "renovate",
+        "dependabot",
+        "simster7"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "kedacore/keda",
+      "url": "https://github.com/kedacore/keda",
+      "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+      "language": "Go",
+      "stars": 10784,
+      "forks": 1640,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "zroubalik",
+        "JorTurFer",
+        "tomkerkhove",
+        "ahmelsayed",
+        "renovate"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "language": "Go",
+      "stars": 31915,
+      "forks": 2487,
+      "stars_today": "48 stars today",
+      "built_by": [
+        "zricethezav",
+        "rgmz",
+        "w0rmr1d3r",
+        "bryanbeverly",
+        "petegallagher"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Christ9038/Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "language": "Go",
+      "stars": 2727,
+      "forks": 710,
+      "stars_today": "15 stars today",
+      "built_by": [
+        "Christ9038",
+        "claude",
+        "v2camp",
+        "Liu8Can",
+        "tianhuanyun"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "sundowndev/phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "stars": 18997,
+      "forks": 6583,
+      "stars_today": "49 stars today",
+      "built_by": [
+        "sundowndev",
+        "renovate-bot",
+        "dependabot",
+        "RomainMaillot",
+        "d4rkc0nd0r"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "go-vikunja/vikunja",
+      "url": "https://github.com/go-vikunja/vikunja",
+      "description": "The task manager you actually own.",
+      "language": "Go",
+      "stars": 6380,
+      "forks": 931,
+      "stars_today": "6 stars today",
+      "built_by": [
+        "kolaente",
+        "renovate",
+        "dpschen",
+        "vikunja-bot"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "open-telemetry/opentelemetry-collector-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+      "description": "Contrib repository for the OpenTelemetry Collector",
+      "language": "Go",
+      "stars": 5108,
+      "forks": 4241,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "renovate",
+        "bogdandrutu",
+        "songy23",
+        "opentelemetrybot",
+        "atoulme"
+      ]
+    }
+  ]
+}
