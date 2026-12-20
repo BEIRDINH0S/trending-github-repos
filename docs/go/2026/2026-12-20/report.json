@@ -1,0 +1,385 @@
+{
+  "metadata": {
+    "date": "2026-12-20",
+    "language": "go",
+    "total_repositories": 22,
+    "total_stars": 558452,
+    "total_forks": 66773,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 41219,
+      "forks": 1101,
+      "stars_today": "219 stars today",
+      "built_by": [
+        "knqyf263",
+        "DmitriyLewen",
+        "dependabot",
+        "nikpivkin",
+        "simar7"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "stars": 50983,
+      "forks": 4715,
+      "stars_today": "25 stars today",
+      "built_by": [
+        "mudler",
+        "localai-org-maint-bot",
+        "dependabot",
+        "mudler-agent"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "betterleaks/betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
+      "language": "Go",
+      "stars": 3592,
+      "forks": 272,
+      "stars_today": "95 stars today",
+      "built_by": [
+        "zricethezav",
+        "betterleaks-rule-builder",
+        "rgmz",
+        "jl-aikido",
+        "joeleonjr"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "stars": 3746,
+      "forks": 740,
+      "stars_today": "126 stars today",
+      "built_by": [
+        "AkhilSharma90",
+        "claude",
+        "Kuro0911",
+        "siwacarn",
+        "bloodgroup-cplusplus"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "go-vikunja/vikunja",
+      "url": "https://github.com/go-vikunja/vikunja",
+      "description": "The task manager you actually own.",
+      "language": "Go",
+      "stars": 6403,
+      "forks": 940,
+      "stars_today": "13 stars today",
+      "built_by": [
+        "kolaente",
+        "renovate",
+        "dpschen",
+        "vikunja-bot"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "stars": 1298,
+      "forks": 215,
+      "stars_today": "38 stars today",
+      "built_by": [
+        "HuskerMinion",
+        "nuno407",
+        "Uthrom",
+        "tioan",
+        "miraassist"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "agentscope-ai/AgentTeams",
+      "url": "https://github.com/agentscope-ai/AgentTeams",
+      "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
+      "language": "Go",
+      "stars": 6379,
+      "forks": 790,
+      "stars_today": "15 stars today",
+      "built_by": [
+        "johnlanni",
+        "shiyiyue1102",
+        "LUOSENGWA",
+        "claude",
+        "Jing-ze"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "krishnassh/gophertube",
+      "url": "https://github.com/krishnassh/gophertube",
+      "description": "A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.",
+      "language": "Go",
+      "stars": 1021,
+      "forks": 46,
+      "stars_today": "84 stars today",
+      "built_by": [
+        "krishnassh",
+        "mojahid8238",
+        "github-actions",
+        "zuweind",
+        "dylannorthrup"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "eugenioenko/ttt",
+      "url": "https://github.com/eugenioenko/ttt",
+      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "language": "Go",
+      "stars": 1417,
+      "forks": 177,
+      "stars_today": "23 stars today",
+      "built_by": [
+        "eugenioenko",
+        "claude",
+        "arimxyer",
+        "github-actions",
+        "SimonOcampo1"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "stars": 36575,
+      "forks": 6046,
+      "stars_today": "60 stars today",
+      "built_by": [
+        "sirozha",
+        "claude",
+        "asdek",
+        "mason5052",
+        "cursoragent"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "stars": 12564,
+      "forks": 4554,
+      "stars_today": "16 stars today",
+      "built_by": [
+        "leecalcote",
+        "MUzairS15",
+        "aabidsofi19",
+        "amitamrutiya",
+        "theBeginner86"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "stars": 127683,
+      "forks": 7494,
+      "stars_today": "168 stars today",
+      "built_by": [
+        "JuliusBrussee",
+        "claude",
+        "github-actions",
+        "nikpushkarski",
+        "AmirF194"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 50526,
+      "forks": 4784,
+      "stars_today": "265 stars today",
+      "built_by": [
+        "yetone",
+        "qq01-hub",
+        "ggbdpq",
+        "yinwu01",
+        "claude"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 41112,
+      "forks": 2259,
+      "stars_today": "17 stars today",
+      "built_by": [
+        "ReneWerner87",
+        "Fenny",
+        "gaby",
+        "claude",
+        "github-actions"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "stars": 51902,
+      "forks": 13105,
+      "stars_today": "63 stars today",
+      "built_by": [
+        "MHSanaei",
+        "alireza0",
+        "dependabot",
+        "HamedSanaei",
+        "hamid-gh98"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "chu0119/Pojun",
+      "url": "https://github.com/chu0119/Pojun",
+      "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+      "language": "Go",
+      "stars": 918,
+      "forks": 513,
+      "stars_today": "11 stars today",
+      "built_by": [
+        "chu0119",
+        "Autumn-27",
+        "claude",
+        "neouks",
+        "FldBudin"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "skydive-project/skydive",
+      "url": "https://github.com/skydive-project/skydive",
+      "description": "An open source real-time network topology and protocols analyzer",
+      "language": "Go",
+      "stars": 3129,
+      "forks": 474,
+      "stars_today": "34 stars today",
+      "built_by": [
+        "safchain",
+        "lebauce",
+        "nplanel",
+        "hunchback",
+        "masco"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "language": "Go",
+      "stars": 53792,
+      "forks": 13201,
+      "stars_today": "46 stars today",
+      "built_by": [
+        "Calcium-Ion",
+        "seefs001",
+        "t0ng7u",
+        "songquanpeng",
+        "feitianbubu"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "seaweedfs/seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+      "language": "Go",
+      "stars": 36687,
+      "forks": 3182,
+      "stars_today": "19 stars today",
+      "built_by": [
+        "chrislusf",
+        "claude",
+        "dependabot",
+        "pingqiu",
+        "kmlebedev"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "dagger/dagger",
+      "url": "https://github.com/dagger/dagger",
+      "description": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
+      "language": "Go",
+      "stars": 16713,
+      "forks": 978,
+      "stars_today": "3 stars today",
+      "built_by": [
+        "sipsma",
+        "vito",
+        "aluzzardi",
+        "shykes",
+        "jedevc"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "woodpecker-ci/woodpecker",
+      "url": "https://github.com/woodpecker-ci/woodpecker",
+      "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
+      "language": "Go",
+      "stars": 8424,
+      "forks": 786,
+      "stars_today": "6 stars today",
+      "built_by": [
+        "bradrydzewski",
+        "renovate",
+        "6543",
+        "qwerty287",
+        "anbraten"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "black-ant/Ant-Browser",
+      "url": "https://github.com/black-ant/Ant-Browser",
+      "description": "指纹浏览器",
+      "language": "Go",
+      "stars": 2369,
+      "forks": 401,
+      "stars_today": "7 stars today",
+      "built_by": [
+        "black-ant",
+        "voidvon",
+        "UltraSoundX",
+        "hmtdpetn",
+        "claude"
+      ]
+    }
+  ]
+}
