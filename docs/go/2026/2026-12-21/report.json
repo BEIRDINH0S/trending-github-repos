@@ -1,0 +1,386 @@
+{
+  "metadata": {
+    "date": "2026-12-21",
+    "language": "go",
+    "total_repositories": 22,
+    "total_stars": 606219,
+    "total_forks": 77272,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "stars": 5547,
+      "forks": 400,
+      "stars_today": "120 stars today",
+      "built_by": [
+        "philschmid",
+        "wanlin31",
+        "MarkDaoust",
+        "LyalinDotCom",
+        "2ynn"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "stars": 51964,
+      "forks": 13131,
+      "stars_today": "66 stars today",
+      "built_by": [
+        "MHSanaei",
+        "alireza0",
+        "dependabot",
+        "HamedSanaei",
+        "hamid-gh98"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "stars": 12598,
+      "forks": 4580,
+      "stars_today": "20 stars today",
+      "built_by": [
+        "leecalcote",
+        "MUzairS15",
+        "aabidsofi19",
+        "amitamrutiya",
+        "theBeginner86"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "stars": 3770,
+      "forks": 747,
+      "stars_today": "22 stars today",
+      "built_by": [
+        "AkhilSharma90",
+        "claude",
+        "Kuro0911",
+        "siwacarn",
+        "bloodgroup-cplusplus"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "zzet/gortex",
+      "url": "https://github.com/zzet/gortex",
+      "description": "Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.",
+      "language": "Go",
+      "stars": 2994,
+      "forks": 357,
+      "stars_today": "13 stars today",
+      "built_by": [
+        "zzet",
+        "aldarund",
+        "peterkc",
+        "pbednarcik",
+        "claude"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "aldinokemal/go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "language": "Go",
+      "stars": 5303,
+      "forks": 1297,
+      "stars_today": "17 stars today",
+      "built_by": [
+        "aldinokemal",
+        "claude",
+        "cursoragent",
+        "gobeyondpty",
+        "juliomuhlbauer"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "betterleaks/betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
+      "language": "Go",
+      "stars": 3621,
+      "forks": 277,
+      "stars_today": "40 stars today",
+      "built_by": [
+        "zricethezav",
+        "betterleaks-rule-builder",
+        "rgmz",
+        "jl-aikido",
+        "joeleonjr"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "language": "Go",
+      "stars": 4878,
+      "forks": 487,
+      "stars_today": "10 stars today",
+      "built_by": [
+        "yohamta0",
+        "SCcagg5",
+        "dependabot",
+        "claude",
+        "arky"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "language": "Go",
+      "stars": 4075,
+      "forks": 436,
+      "stars_today": "12 stars today",
+      "built_by": [
+        "strelov1",
+        "claude",
+        "dependabot",
+        "github-actions",
+        "superplaneagent"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "stars": 32692,
+      "forks": 4201,
+      "stars_today": "9 stars today",
+      "built_by": [
+        "tbg",
+        "yuzefovich",
+        "knz",
+        "nvb",
+        "RaduBerinde"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "NoFxAiOS/nofx",
+      "url": "https://github.com/NoFxAiOS/nofx",
+      "description": "Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.",
+      "language": "Go",
+      "stars": 13455,
+      "forks": 3084,
+      "stars_today": "6 stars today",
+      "built_by": [
+        "tinkle-community",
+        "icyouo",
+        "the-dev-z",
+        "claude"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Silo-Server/silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "language": "Go",
+      "stars": 1490,
+      "forks": 148,
+      "stars_today": "17 stars today",
+      "built_by": [
+        "Quick104",
+        "claude",
+        "Rhainland",
+        "blurbery",
+        "RXWatcher"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 190897,
+      "forks": 19755,
+      "stars_today": "140 stars today",
+      "built_by": [
+        "mxyng",
+        "dhiltgen",
+        "jmorganca",
+        "BruceMacD",
+        "jessegross"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "milvus-io/milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "language": "Go",
+      "stars": 46921,
+      "forks": 4382,
+      "stars_today": "7 stars today",
+      "built_by": [
+        "congqixia",
+        "JinHai-CN",
+        "bigsheeper",
+        "zhuwenxing",
+        "xiaocai2333"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "language": "Go",
+      "stars": 41131,
+      "forks": 5128,
+      "stars_today": "40 stars today",
+      "built_by": [
+        "nekohasekai",
+        "Mahdi-zarei",
+        "macronut",
+        "flyzstu",
+        "NagaseMinato"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "micro-editor/micro",
+      "url": "https://github.com/micro-editor/micro",
+      "description": "A modern and intuitive terminal-based text editor",
+      "language": "Go",
+      "stars": 30137,
+      "forks": 1426,
+      "stars_today": "3 stars today",
+      "built_by": [
+        "zyedidia",
+        "JoeKar",
+        "dmaluka",
+        "boombuler",
+        "Neko-Box-Coder"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "qier222/YesPlayMusic",
+      "url": "https://github.com/qier222/YesPlayMusic",
+      "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+      "language": "Go",
+      "stars": 34126,
+      "forks": 4686,
+      "stars_today": "19 stars today",
+      "built_by": [
+        "qier222",
+        "claude",
+        "devin-ai-integration",
+        "WhitePaper233",
+        "regancz"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Azure/AgentBaker",
+      "url": "https://github.com/Azure/AgentBaker",
+      "description": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
+      "language": "Go",
+      "stars": 165,
+      "forks": 285,
+      "stars_today": "0 stars today",
+      "built_by": [
+        "anujmaheshwari1",
+        "renovate",
+        "AbelHu",
+        "cameronmeissner",
+        "aks-node-assistant"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "navidrome/navidrome",
+      "url": "https://github.com/navidrome/navidrome",
+      "description": "🎧 Your Personal Streaming Service",
+      "language": "Go",
+      "stars": 25451,
+      "forks": 1912,
+      "stars_today": "20 stars today",
+      "built_by": [
+        "deluan",
+        "dependabot",
+        "kgarner7",
+        "dependabot-preview",
+        "caiocotts"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Azure/azure-dev",
+      "url": "https://github.com/Azure/azure-dev",
+      "description": "A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.",
+      "language": "Go",
+      "stars": 581,
+      "forks": 404,
+      "stars_today": "0 stars today",
+      "built_by": [
+        "vhvb1989",
+        "Copilot",
+        "weikanglim",
+        "wbreza",
+        "JeffreyCA"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "stars": 90792,
+      "forks": 8538,
+      "stars_today": "11 stars today",
+      "built_by": [
+        "bep",
+        "dependabot",
+        "jmooring",
+        "spf13",
+        "anthonyfok"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "erigontech/erigon",
+      "url": "https://github.com/erigontech/erigon",
+      "description": "Ethereum implementation on the efficiency frontier",
+      "language": "Go",
+      "stars": 3631,
+      "forks": 1611,
+      "stars_today": "3 stars today",
+      "built_by": [
+        "AskAlexSharov",
+        "obscuren",
+        "karalabe",
+        "yperbasis",
+        "Giulio2002"
+      ]
+    }
+  ]
+}
