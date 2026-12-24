@@ -1,0 +1,370 @@
+{
+  "metadata": {
+    "date": "2026-12-24",
+    "language": "rust",
+    "total_repositories": 21,
+    "total_stars": 921682,
+    "total_forks": 95573,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars": 110164,
+      "forks": 14186,
+      "stars_today": "649 stars today",
+      "built_by": [
+        "ruvnet",
+        "claude",
+        "proffesor-for-testing",
+        "aepod",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "language": "Rust",
+      "stars": 5838,
+      "forks": 722,
+      "stars_today": "246 stars today",
+      "built_by": [
+        "mantrakp04",
+        "claude",
+        "shivamhwp",
+        "araeyn",
+        "narasaka"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio",
+      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "language": "Rust",
+      "stars": 34198,
+      "forks": 3558,
+      "stars_today": "36 stars today",
+      "built_by": [
+        "traviscibot",
+        "Darksonn",
+        "carllerche",
+        "alexcrichton",
+        "taiki-e"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "language": "Rust",
+      "stars": 73197,
+      "forks": 3686,
+      "stars_today": "82 stars today",
+      "built_by": [
+        "dani-garcia",
+        "BlackDex",
+        "jjlin",
+        "mprasil",
+        "stefan0xC"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "language": "Rust",
+      "stars": 121953,
+      "forks": 16215,
+      "stars_today": "111 stars today",
+      "built_by": [
+        "bors",
+        "matthiaskrgr",
+        "RalfJung",
+        "GuillaumeGomez",
+        "matklad"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13846,
+      "forks": 1034,
+      "stars_today": "640 stars today",
+      "built_by": [
+        "yujonglee",
+        "ComputelessComputer",
+        "devin-ai-integration",
+        "duckduckhero",
+        "cursoragent"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "pnpm/pnpm",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Fast, disk space efficient package manager",
+      "language": "Rust",
+      "stars": 37346,
+      "forks": 2061,
+      "stars_today": "11 stars today",
+      "built_by": [
+        "zkochan",
+        "claude",
+        "KSXGitHub",
+        "rstacruz",
+        "renovate-bot"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23972,
+      "forks": 2791,
+      "stars_today": "269 stars today",
+      "built_by": [
+        "1jehuang",
+        "github-actions",
+        "claude",
+        "SiavZ",
+        "gdamprint-cmyk"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "language": "Rust",
+      "stars": 97491,
+      "forks": 5296,
+      "stars_today": "54 stars today",
+      "built_by": [
+        "Jarred-Sumner",
+        "robobun",
+        "dylan-conway",
+        "autofix-ci",
+        "claude"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "description": "An extremely fast Python linter and code formatter, written in Rust.",
+      "language": "Rust",
+      "stars": 52083,
+      "forks": 2853,
+      "stars_today": "37 stars today",
+      "built_by": [
+        "charliermarsh",
+        "MichaReiser",
+        "AlexWaygood",
+        "renovate",
+        "sharkdp"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "vectordotdev/vector",
+      "url": "https://github.com/vectordotdev/vector",
+      "description": "A high-performance observability data pipeline.",
+      "language": "Rust",
+      "stars": 23202,
+      "forks": 2500,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "dependabot",
+        "jszwedko",
+        "pront",
+        "binarylogic",
+        "thomasqueirozb"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "rust-lang/cargo",
+      "url": "https://github.com/rust-lang/cargo",
+      "description": "The Rust package manager",
+      "language": "Rust",
+      "stars": 15995,
+      "forks": 3275,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "bors",
+        "epage",
+        "weihanglo",
+        "ehuss",
+        "alexcrichton"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "language": "Rust",
+      "stars": 32719,
+      "forks": 4556,
+      "stars_today": "142 stars today",
+      "built_by": [
+        "cjdsellers",
+        "faysou",
+        "limx0",
+        "filipmacek",
+        "davidsblom"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 34967,
+      "forks": 1141,
+      "stars_today": "1,659 stars today",
+      "built_by": [
+        "Ray-lea",
+        "claude",
+        "bronyaicu",
+        "hayxe1",
+        "digital-bombyx"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "language": "Rust",
+      "stars": 137278,
+      "forks": 22708,
+      "stars_today": "274 stars today",
+      "built_by": [
+        "rustdesk",
+        "fufesou",
+        "21pages",
+        "Kingtous",
+        "Heap-Hop"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "serde-rs/serde",
+      "url": "https://github.com/serde-rs/serde",
+      "description": "Serialization framework for Rust",
+      "language": "Rust",
+      "stars": 11262,
+      "forks": 1122,
+      "stars_today": "10 stars today",
+      "built_by": [
+        "dtolnay",
+        "erickt",
+        "Mingun",
+        "oli-obk",
+        "mitsuhiko"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "clap-rs/clap",
+      "url": "https://github.com/clap-rs/clap",
+      "description": "A full featured, fast Command Line Argument Parser for Rust",
+      "language": "Rust",
+      "stars": 17078,
+      "forks": 1354,
+      "stars_today": "2 stars today",
+      "built_by": [
+        "epage",
+        "kbknapp",
+        "pksunkara",
+        "bors",
+        "homu"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "biomejs/biome",
+      "url": "https://github.com/biomejs/biome",
+      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+      "language": "Rust",
+      "stars": 26519,
+      "forks": 1433,
+      "stars_today": "15 stars today",
+      "built_by": [
+        "ematipico",
+        "dyc3",
+        "renovate",
+        "Conaclos",
+        "sebmck"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "language": "Rust",
+      "stars": 39131,
+      "forks": 3999,
+      "stars_today": "44 stars today",
+      "built_by": [
+        "dependabot",
+        "emilio",
+        "Ms2ger",
+        "jdm",
+        "mrobinson"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "stars": 8988,
+      "forks": 658,
+      "stars_today": "18 stars today",
+      "built_by": [
+        "sox8502",
+        "small-angel",
+        "myles332",
+        "claude",
+        "rehaanahmad2013"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "NVIDIA/cuda-rust",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "language": "Rust",
+      "stars": 4455,
+      "forks": 425,
+      "stars_today": "29 stars today",
+      "built_by": [
+        "nihalpasham",
+        "elibol",
+        "vyncint",
+        "uurl",
+        "honeyspoon"
+      ]
+    }
+  ]
+}
