@@ -1,0 +1,353 @@
+{
+  "metadata": {
+    "date": "2026-12-28",
+    "language": "go",
+    "total_repositories": 20,
+    "total_stars": 521886,
+    "total_forks": 54450,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 62162,
+      "forks": 4817,
+      "stars_today": "534 stars today",
+      "built_by": [
+        "lizhengfeng101",
+        "wu21-web",
+        "chethanuk",
+        "Qiyuanqiii",
+        "stay-foolish-forever"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "gin-gonic/gin",
+      "url": "https://github.com/gin-gonic/gin",
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "language": "Go",
+      "stars": 89869,
+      "forks": 8912,
+      "stars_today": "20 stars today",
+      "built_by": [
+        "manucorporat",
+        "appleboy",
+        "javierprovecho",
+        "thinkerou",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "stars": 2956,
+      "forks": 174,
+      "stars_today": "172 stars today",
+      "built_by": [
+        "armanlife",
+        "EVOL-ution",
+        "hosni",
+        "mehdichamani",
+        "EbiDevSharp"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "junegunn/fzf",
+      "url": "https://github.com/junegunn/fzf",
+      "description": "🌸 A command-line fuzzy finder",
+      "language": "Go",
+      "stars": 85075,
+      "forks": 3127,
+      "stars_today": "28 stars today",
+      "built_by": [
+        "junegunn",
+        "dependabot",
+        "bitraid",
+        "LangLangBart",
+        "janlazo"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "stars": 26504,
+      "forks": 3277,
+      "stars_today": "8 stars today",
+      "built_by": [
+        "ibuildthecloud",
+        "kinarashah",
+        "dramich",
+        "jakefhyde",
+        "jiaqiluo"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "language": "Go",
+      "stars": 32265,
+      "forks": 1982,
+      "stars_today": "111 stars today",
+      "built_by": [
+        "mlsmaycon",
+        "pascal-fischer",
+        "lixmal",
+        "braginini",
+        "pappz"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Gentleman-Programming/gentle-ai",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
+      "language": "Go",
+      "stars": 10129,
+      "forks": 928,
+      "stars_today": "5 stars today",
+      "built_by": [
+        "Alan-TheGentleman",
+        "decode2",
+        "dnlrsls",
+        "ElCaaarnal",
+        "egdev6"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "stars": 30838,
+      "forks": 8028,
+      "stars_today": "10 stars today",
+      "built_by": [
+        "technosophos",
+        "adamreese",
+        "mattfarina",
+        "dependabot",
+        "gjenkins8"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "stars": 68484,
+      "forks": 11218,
+      "stars_today": "28 stars today",
+      "built_by": [
+        "fabxc",
+        "juliusv",
+        "beorn7",
+        "bboreham",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "opencost/opencost",
+      "url": "https://github.com/opencost/opencost",
+      "description": "Cost monitoring for Kubernetes workloads and cloud costs",
+      "language": "Go",
+      "stars": 6876,
+      "forks": 1008,
+      "stars_today": "1 star today",
+      "built_by": [
+        "AjayTripathy",
+        "nikovacevic",
+        "mbolt35",
+        "Sean-Holcomb",
+        "mattray"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "danielmiessler/Fabric",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "language": "Go",
+      "stars": 45034,
+      "forks": 4459,
+      "stars_today": "10 stars today",
+      "built_by": [
+        "ksylvan",
+        "danielmiessler",
+        "github-actions",
+        "eugeis",
+        "claude"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "89luca89/distrobox",
+      "url": "https://github.com/89luca89/distrobox",
+      "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
+      "language": "Go",
+      "stars": 13362,
+      "forks": 581,
+      "stars_today": "46 stars today",
+      "built_by": [
+        "89luca89",
+        "actions-user",
+        "balanza",
+        "dottorblaster",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "margbug01/OpenBar",
+      "url": "https://github.com/margbug01/OpenBar",
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "language": "Go",
+      "stars": 1115,
+      "forks": 207,
+      "stars_today": "120 stars today",
+      "built_by": [
+        "margbug01-cyber",
+        "zhegeshijiehuiyouai",
+        "margbug01",
+        "helloktity",
+        "claude"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "openbkn-ai/bkn-foundry",
+      "url": "https://github.com/openbkn-ai/bkn-foundry",
+      "description": "BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.",
+      "language": "Go",
+      "stars": 2877,
+      "forks": 257,
+      "stars_today": "68 stars today",
+      "built_by": [
+        "claude",
+        "sh00tg0a1",
+        "leecky",
+        "github-actions",
+        "kenlee1988"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "go-git/go-git",
+      "url": "https://github.com/go-git/go-git",
+      "description": "A highly extensible Git implementation in pure Go.",
+      "language": "Go",
+      "stars": 7886,
+      "forks": 1130,
+      "stars_today": "0 stars today",
+      "built_by": [
+        "pjbgf",
+        "mcuadros",
+        "hiddeco",
+        "aymanbagabas",
+        "smola"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "language": "Go",
+      "stars": 4965,
+      "forks": 507,
+      "stars_today": "24 stars today",
+      "built_by": [
+        "yohamta0",
+        "SCcagg5",
+        "dependabot",
+        "claude",
+        "pcbeingused33"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "gastownhall/gascity",
+      "url": "https://github.com/gastownhall/gascity",
+      "description": "Orchestration-builder SDK for multi-agent coding workflows",
+      "language": "Go",
+      "stars": 1722,
+      "forks": 524,
+      "stars_today": "3 stars today",
+      "built_by": [
+        "julianknutsen",
+        "claude",
+        "quad341",
+        "gascity-eddie",
+        "sjarmak"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "karmada-io/karmada",
+      "url": "https://github.com/karmada-io/karmada",
+      "description": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
+      "language": "Go",
+      "stars": 5802,
+      "forks": 1307,
+      "stars_today": "1 star today",
+      "built_by": [
+        "karmada-bot",
+        "RainbowMango",
+        "XiShanYongYe-Chang",
+        "zhzhuang-zju",
+        "dependabot"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "sqlc-dev/sqlc",
+      "url": "https://github.com/sqlc-dev/sqlc",
+      "description": "Generate type-safe code from SQL",
+      "language": "Go",
+      "stars": 18686,
+      "forks": 1162,
+      "stars_today": "8 stars today",
+      "built_by": [
+        "kyleconroy",
+        "dependabot",
+        "andrewmbenton",
+        "victoraugustolls",
+        "claude"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "vllm-project/aibrix",
+      "url": "https://github.com/vllm-project/aibrix",
+      "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
+      "language": "Go",
+      "stars": 5279,
+      "forks": 845,
+      "stars_today": "2 stars today",
+      "built_by": [
+        "Jeffwan",
+        "varungup90",
+        "googs1025",
+        "DwyaneShi",
+        "zhangjyr"
+      ]
+    }
+  ]
+}
