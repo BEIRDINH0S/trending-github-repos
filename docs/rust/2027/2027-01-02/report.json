@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "date": "2027-01-02",
+    "language": "rust",
+    "total_repositories": 16,
+    "total_stars": 562609,
+    "total_forks": 50418,
+    "generated_by": "GitHub Trending Scraper",
+    "format_version": "1.0"
+  },
+  "repositories": [
+    {
+      "rank": 1,
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 9903,
+      "forks": 658,
+      "stars_today": "1,564 stars today",
+      "built_by": [
+        "physicsdolphin",
+        "claude",
+        "Catnip202X",
+        "steppergg",
+        "Unbistrackted"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 42546,
+      "forks": 2816,
+      "stars_today": "45 stars today",
+      "built_by": [
+        "AlexsJones",
+        "claude",
+        "dependabot",
+        "github-actions",
+        "three-foxes-in-a-trenchcoat"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 73684,
+      "forks": 3564,
+      "stars_today": "161 stars today",
+      "built_by": [
+        "awesomekling",
+        "trflynn89",
+        "kalenikaliaksandr",
+        "shannonbooth",
+        "AtkinsSJ"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "language": "Rust",
+      "stars": 35687,
+      "forks": 3207,
+      "stars_today": "104 stars today",
+      "built_by": [
+        "t8y2",
+        "zipg",
+        "github-actions",
+        "ThugKd",
+        "eryajf"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "s1dashu/quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "language": "Rust",
+      "stars": 5460,
+      "forks": 451,
+      "stars_today": "191 stars today",
+      "built_by": [
+        "s1dashu",
+        "claude",
+        "Zhanminyue98",
+        "gexiaosen",
+        "Lzjin426"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "stars": 8995,
+      "forks": 371,
+      "stars_today": "212 stars today",
+      "built_by": [
+        "dmtrKovalenko",
+        "claude",
+        "kremnyi",
+        "ashtonchew",
+        "silouanwright"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "language": "Rust",
+      "stars": 2688,
+      "forks": 261,
+      "stars_today": "166 stars today",
+      "built_by": [
+        "jazzenchen",
+        "claude",
+        "zqy5618",
+        "Ultroncn",
+        "QFAN04"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "language": "Rust",
+      "stars": 8877,
+      "forks": 467,
+      "stars_today": "215 stars today",
+      "built_by": [
+        "FortoGraphy",
+        "claude",
+        "Illumye",
+        "limburatorul",
+        "BiparJoy"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "description": "Property-based testing for web and terminal UIs",
+      "language": "Rust",
+      "stars": 5008,
+      "forks": 173,
+      "stars_today": "68 stars today",
+      "built_by": [
+        "owickstrom",
+        "Uzaaft",
+        "ink7047",
+        "claude",
+        "ulsa"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "language": "Rust",
+      "stars": 31465,
+      "forks": 3825,
+      "stars_today": "271 stars today",
+      "built_by": [
+        "jub0t",
+        "claude",
+        "Domica",
+        "marcinx98x",
+        "cursoragent"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "language": "Rust",
+      "stars": 20138,
+      "forks": 1631,
+      "stars_today": "411 stars today",
+      "built_by": [
+        "claude",
+        "kajisho5",
+        "github-actions",
+        "claude",
+        "Ethereal49"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "stars": 9947,
+      "forks": 730,
+      "stars_today": "96 stars today",
+      "built_by": [
+        "sox8502",
+        "small-angel",
+        "myles332",
+        "claude",
+        "rehaanahmad2013"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "stars": 3718,
+      "forks": 423,
+      "stars_today": "43 stars today",
+      "built_by": [
+        "fabio-rovai",
+        "claude",
+        "rudycelekli",
+        "MatthewYe"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "language": "Rust",
+      "stars": 141019,
+      "forks": 22359,
+      "stars_today": "143 stars today",
+      "built_by": [
+        "jif-oai",
+        "etraut-openai",
+        "bolinfest",
+        "aibrahim-oai",
+        "pakrym-oai"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 135183,
+      "forks": 8302,
+      "stars_today": "440 stars today",
+      "built_by": [
+        "pbakaus",
+        "claude",
+        "abdulwahabone",
+        "github-actions",
+        "cursoragent"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "AprilNEA/OpenLogi",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "language": "Rust",
+      "stars": 28291,
+      "forks": 1180,
+      "stars_today": "83 stars today",
+      "built_by": [
+        "AprilNEA",
+        "davidbudnick",
+        "4ni1ak",
+        "aprilnea",
+        "github-actions"
+      ]
+    }
+  ]
+}
